@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visora | IT Solutions &amp; Digital Presence Agency</title>
+<meta name="description" content="Visora designs and engineers high-converting websites, AI chatbots and automations, paid ad campaigns, Google review systems, video production, and social media under one senior team.">
+<meta name="theme-color" content="#f8f9fb">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://visora.agency">
+<meta property="og:title" content="Visora | We Build &amp; Grow Your Presence Online">
+<meta property="og:description" content="Websites, AI automations, ads, Google reviews, video editing, and social media — engineered and operated by one team.">
+<meta property="og:image" content="https://visora.agency/images/og.jpg">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap">
+<link rel="preload" as="image" href="images/hero-mountain.webp" fetchpriority="high">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="main.js" defer></script>
+</head>
+<body>
+<svg width="0" height="0" class="sprite" aria-hidden="true">
+  <defs>
+    <linearGradient id="v-back" x1="5" y1="7" x2="15" y2="25" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="v-front" x1="27" y1="7" x2="14" y2="25" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="v-ink" x1="27" y1="7" x2="14" y2="25" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+  </defs>
+  <symbol id="logo" viewBox="0 0 32 32">
+    <rect x="0.75" y="0.75" width="30.5" height="30.5" rx="7.25" fill="#0F172A" stroke="rgba(15,23,42,0.18)" stroke-width="1"/>
+    <path d="M5.5 7.5H10.3L16 19.6L13.6 24.5L5.5 7.5Z" fill="url(#v-back)"/>
+    <path d="M21.7 7.5H26.5L18.4 24.5H13.6L21.7 7.5Z" fill="url(#v-front)"/>
+    <path d="M16 7.5L17.9 10.6L16 13.7L14.1 10.6L16 7.5Z" fill="#93C5FD"/>
+  </symbol>
+  <symbol id="logo-mark" viewBox="0 0 32 32">
+    <path d="M4.5 6.5H9.8L16 19.8L13.4 25.5L4.5 6.5Z" fill="url(#v-back)"/>
+    <path d="M22.2 6.5H27.5L18.6 25.5H13.4L22.2 6.5Z" fill="url(#v-ink)"/>
+    <path d="M16 6.5L18.1 10L16 13.5L13.9 10L16 6.5Z" fill="#1D4ED8"/>
+  </symbol>
+  <symbol id="logo-screen" viewBox="0 0 32 32">
+    <path d="M4.5 6.5H9.8L16 19.8L13.4 25.5L4.5 6.5Z" fill="url(#v-back)"/>
+    <path d="M22.2 6.5H27.5L18.6 25.5H13.4L22.2 6.5Z" fill="url(#v-front)"/>
+    <path d="M16 6.5L18.1 10L16 13.5L13.9 10L16 6.5Z" fill="#93C5FD"/>
+  </symbol>
+  <symbol id="arrow" viewBox="0 0 24 24">
+    <path d="M4 12h16m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="arrow-up" viewBox="0 0 24 24">
+    <path d="M12 19V5m-6 6 6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="star" viewBox="0 0 24 24">
+    <path d="m12 2.5 2.9 6.2 6.8.8-5 4.6 1.3 6.7-6-3.3-6 3.3 1.3-6.7-5-4.6 6.8-.8z" fill="currentColor"/>
+  </symbol>
+  <symbol id="google" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053z"/>
+  </symbol>
+  <symbol id="meta" viewBox="0 0 24 24">
+    <path d="M2.5 15.3C2.5 10.3 4.8 6.5 7.5 6.5c4.2 0 5.4 11 10.3 11 2.2 0 3.7-1.4 3.7-3.8 0-4-2.2-7.2-4.9-7.2-4.3 0-6 11-11 11-1.9 0-3.1-.8-3.1-2.2z" fill="none" stroke="currentColor" stroke-width="2.4"/>
+  </symbol>
+  <symbol id="tiktok" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/>
+  </symbol>
+  <symbol id="linkedin" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455zM5.337 7.433a2.064 2.064 0 1 1 0-4.128 2.064 2.064 0 0 1 0 4.128zm1.782 13.019H3.555V9h3.564z"/>
+  </symbol>
+</svg>
+
+<a class="skip" href="#hero-heading" data-i18n="skip">Skip to content</a>
+
+<header class="nav" id="top">
+  <div class="wrap nav-row">
+    <a class="brand" href="#top" aria-label="Visora, back to top" data-i18n-aria="brand.aria">
+      <svg class="brand-mark" aria-hidden="true"><use href="#logo"/></svg>
+      <span class="brand-word">Visora</span>
+    </a>
+    <nav id="menu" aria-label="Primary" data-i18n-aria="nav.aria">
+      <a href="#services" data-i18n="nav.services">Services</a>
+      <a href="#work" data-i18n="nav.work">Work</a>
+      <a href="#studio" data-i18n="nav.studio">Studio</a>
+      <a href="#process" data-i18n="nav.process">Process</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="nav-end">
+      <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="lang.aria">
+        <button type="button" data-lang="en" aria-pressed="true" lang="en">EN</button>
+        <button type="button" data-lang="fr" aria-pressed="false" lang="fr">FR</button>
+        <button type="button" data-lang="ar" aria-pressed="false" lang="ar">ع</button>
+      </div>
+      <a class="btn btn-small" href="#contact"><span data-i18n="nav.cta">Start a project</span> <svg class="dir-arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="pill"><span class="live-dot" aria-hidden="true"></span><span data-i18n="hero.pill">IT Solutions &amp; Digital Presence Agency</span></p>
+          <h1 id="hero-heading" tabindex="-1">
+            <span class="line"><span data-i18n="hero.line1">We Build &amp; Grow</span></span>
+            <span class="line"><span data-i18n="hero.line2">Your Presence Online</span></span>
+          </h1>
+          <p class="lead" data-i18n="hero.lead">Websites, AI automations, paid acquisition, Google reviews, video production, and social media — engineered and managed by one accountable team.</p>
+          <div class="actions">
+            <a class="btn" href="#contact"><span data-i18n="hero.cta">Start a project</span> <svg class="dir-arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="ghost" href="#work"><span><svg aria-hidden="true"><use href="#arrow"/></svg></span><span data-i18n="hero.secondary">Explore our work</span></a>
+          </div>
+        </div>
+
+        <div class="hero-stage" aria-hidden="true">
+          <svg class="hero-arc" viewBox="0 0 760 520" fill="none">
+            <defs>
+              <linearGradient id="arc-aura" x1="80" y1="450" x2="640" y2="30" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0"/>
+                <stop offset="38%" stop-color="#3B82F6" stop-opacity="0.24"/>
+                <stop offset="68%" stop-color="#1D4ED8" stop-opacity="0.34"/>
+                <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+              </linearGradient>
+              <linearGradient id="arc-rim" x1="110" y1="430" x2="650" y2="24" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#60A5FA" stop-opacity="0"/>
+                <stop offset="34%" stop-color="#2563EB" stop-opacity="0.68"/>
+                <stop offset="64%" stop-color="#93C5FD" stop-opacity="0.92"/>
+                <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+              </linearGradient>
+              <filter id="arc-blur" x="-20%" y="-20%" width="140%" height="140%">
+                <feGaussianBlur stdDeviation="24"/>
+              </filter>
+            </defs>
+            <path d="M90 470 C 125 220, 345 45, 690 18" stroke="url(#arc-aura)" stroke-width="58" stroke-linecap="round" filter="url(#arc-blur)"/>
+            <path d="M108 455 C 145 215, 360 48, 690 22" stroke="url(#arc-rim)" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+
+          <div class="laptop">
+            <div class="laptop-lid">
+              <div class="laptop-bezel">
+                <span class="laptop-cam"></span>
+                <div class="laptop-screen">
+                  <img src="images/hero-mountain.webp" width="1280" height="800" alt="" fetchpriority="high">
+                  <div class="screen-ui">
+                    <div class="screen-nav">
+                      <span class="screen-brand">
+                        <svg viewBox="0 0 32 32"><use href="#logo-screen"/></svg>
+                        <span>Visora</span>
+                      </span>
+                      <ul class="screen-links">
+                        <li data-i18n="nav.services">Services</li>
+                        <li data-i18n="nav.work">Work</li>
+                        <li data-i18n="nav.studio">Studio</li>
+                      </ul>
+                      <span class="screen-pill">
+                        <span data-i18n="screen.navCta">Get in touch</span>
+                        <svg class="dir-arrow"><use href="#arrow"/></svg>
+                      </span>
+                    </div>
+                    <div class="screen-hero">
+                      <p class="screen-title">
+                        <span data-i18n="screen.line1">A Stronger</span>
+                        <span data-i18n="screen.line2">Digital Presence</span>
+                      </p>
+                      <p class="screen-sub" data-i18n="screen.sub">Websites, automation, and growth systems built to elevate your brand online.</p>
+                      <div class="screen-actions">
+                        <span class="screen-btn">
+                          <span data-i18n="screen.cta">Start a Project</span>
+                          <svg class="dir-arrow"><use href="#arrow"/></svg>
+                        </span>
+                        <span class="screen-watch">
+                          <span class="screen-play"></span>
+                          <span data-i18n="screen.watch">Watch Our Work</span>
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="laptop-base"></div>
+            <div class="laptop-shadow"></div>
+          </div>
+        </div>
+      </div>
+
+      <dl class="metrics">
+        <div>
+          <dt data-i18n="metrics.disciplines">Core disciplines</dt>
+          <dd>06</dd>
+        </div>
+        <div>
+          <dt data-i18n="metrics.networks">Ad networks managed</dt>
+          <dd>04</dd>
+        </div>
+        <div>
+          <dt data-i18n="metrics.automation">Automated lead response</dt>
+          <dd>24/7</dd>
+        </div>
+        <div>
+          <dt data-i18n="metrics.reply">Direct team reply</dt>
+          <dd data-i18n="metrics.replyVal">&lt; 24h</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="platforms" aria-label="Managed advertising platforms" data-i18n-aria="platforms.aria">
+    <div class="wrap">
+      <p data-reveal data-i18n="platforms.label">Managed acquisition channels</p>
+      <ul role="list">
+        <li data-reveal><svg aria-hidden="true"><use href="#google"/></svg>Google Ads</li>
+        <li data-reveal><svg aria-hidden="true"><use href="#meta"/></svg>Meta Business</li>
+        <li data-reveal><svg aria-hidden="true"><use href="#tiktok"/></svg>TikTok Ads</li>
+        <li data-reveal><svg aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn Ads</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section wrap" id="services">
+    <div class="head">
+      <div>
+        <p class="tag" data-reveal data-i18n="services.tag">01 / Services</p>
+        <h2 data-reveal data-i18n="services.title">Everything you need to compete online</h2>
+      </div>
+      <p data-reveal data-i18n="services.intro">Engage us for one discipline or consolidate all six. Every system is designed to work together, managed directly by the same senior specialists.</p>
+    </div>
+
+    <div class="services">
+      <article class="card wide" data-reveal>
+        <div class="card-text">
+          <span class="card-index" aria-hidden="true">01</span>
+          <h3 data-i18n="svc.web.title">Websites &amp; Web Apps</h3>
+          <p data-i18n="svc.web.desc">Fast, conversion-focused websites, storefronts, and custom web applications engineered for mobile clarity, technical SEO, and measurable speed.</p>
+          <ul class="chips" role="list">
+            <li data-i18n="svc.web.c1">Custom UI &amp; Dev</li>
+            <li data-i18n="svc.web.c2">E-Commerce</li>
+            <li data-i18n="svc.web.c3">Core Web Vitals</li>
+          </ul>
+          <a href="#contact" data-service="Website"><span data-i18n="svc.web.cta">Plan a website</span> <svg class="dir-arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="demo demo-media">
+          <img src="images/service-engineering.webp" width="1200" height="720" alt="Dual-screen developer workstation displaying web application code and a live analytics dashboard" data-i18n-alt="svc.web.alt" loading="lazy" decoding="async">
+          <span class="media-badge" aria-hidden="true" data-i18n="svc.web.badge">Engineering · Responsive</span>
+        </div>
+      </article>
+
+      <article class="card" data-reveal>
+        <div class="demo demo-chat" aria-hidden="true">
+          <div class="chat-bar">
+            <span class="live-dot"></span>
+            <span data-i18n="svc.chat.bar">Visora Assistant · Automated</span>
+          </div>
+          <p class="them" data-i18n="svc.chat.m1">Are you open on Saturday?</p>
+          <p class="us" data-i18n="svc.chat.m2">Yes, 09:00 to 14:00. Shall I reserve a slot for you?</p>
+          <p class="them" data-i18n="svc.chat.m3">10:30 please</p>
+          <p class="us" data-i18n="svc.chat.m4">Confirmed. Calendar invite and details are on the way.</p>
+        </div>
+        <div class="card-text">
+          <span class="card-index" aria-hidden="true">02</span>
+          <h3 data-i18n="svc.chat.title">Automation &amp; AI Chatbots</h3>
+          <p data-i18n="svc.chat.desc">Customers receive accurate answers and instant bookings around the clock while lead routing and repetitive admin run automatically.</p>
+          <ul class="chips" role="list">
+            <li data-i18n="svc.chat.c1">24/7 Chat Agents</li>
+            <li data-i18n="svc.chat.c2">CRM Sync</li>
+            <li data-i18n="svc.chat.c3">Workflow Ops</li>
+          </ul>
+          <a href="#contact" data-service="Automation & chatbot"><span data-i18n="svc.chat.cta">Automate workflows</span> <svg class="dir-arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </article>
+
+      <article class="card" data-reveal>
+        <div class="demo demo-ads" aria-hidden="true">
+          <div class="ads-head">
+            <span data-i18n="svc.ads.h1">Channel Allocation</span>
+            <span data-i18n="svc.ads.h2">Live Optimization</span>
+          </div>
+          <div class="ads-row" style="--from:.45;--to:.92"><svg><use href="#google"/></svg><i></i><span>44%</span></div>
+          <div class="ads-row" style="--from:.60;--to:.74"><svg><use href="#meta"/></svg><i></i><span>31%</span></div>
+          <div class="ads-row" style="--from:.55;--to:.42"><svg><use href="#tiktok"/></svg><i></i><span>15%</span></div>
+          <div class="ads-row" style="--from:.50;--to:.28"><svg><use href="#linkedin"/></svg><i></i><span>10%</span></div>
+        </div>
+        <div class="card-text">
+          <span class="card-index" aria-hidden="true">03</span>
+          <h3 data-i18n="svc.ads.title">Performance Ads</h3>
+          <p data-i18n="svc.ads.desc">Targeted campaigns across Google, Meta, TikTok, and LinkedIn with transparent attribution. Budget shifts toward whichever channel delivers qualified customers.</p>
+          <ul class="chips" role="list">
+            <li data-i18n="svc.ads.c1">Search &amp; Social</li>
+            <li data-i18n="svc.ads.c2">Conversion Tracking</li>
+            <li data-i18n="svc.ads.c3">Creative Testing</li>
+          </ul>
+          <a href="#contact" data-service="Ads"><span data-i18n="svc.ads.cta">Launch a campaign</span> <svg class="dir-arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </article>
+
+      <article class="card wide" data-reveal>
+        <div class="card-text">
+          <span class="card-index" aria-hidden="true">04</span>
+          <h3 data-i18n="svc.rev.title">Google Reviews &amp; Reputation</h3>
+          <p data-i18n="svc.rev.desc">Automated review invitations delivered at the right moment after service, paired with consistent, thoughtful responses that lift local search rankings.</p>
+          <ul class="chips" role="list">
+            <li data-i18n="svc.rev.c1">Automated Invites</li>
+            <li data-i18n="svc.rev.c2">Managed Replies</li>
+            <li data-i18n="svc.rev.c3">Local SEO</li>
+          </ul>
+          <a href="#contact" data-service="Google reviews"><span data-i18n="svc.rev.cta">Strengthen your reviews</span> <svg class="dir-arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="demo demo-reviews" aria-hidden="true">
+          <div class="ask">
+            <div class="ask-top">
+              <span class="ask-label" data-i18n="svc.rev.profile">Google Business Profile</span>
+              <span class="ask-score">4.9 / 5.0</span>
+            </div>
+            <p data-i18n="svc.rev.prompt">Thank you for working with us. How was your experience?</p>
+            <div class="stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div>
+          </div>
+          <div class="reply"><svg><use href="#logo-mark"/></svg><p data-i18n="svc.rev.reply">Verified reply published by your team</p></div>
+        </div>
+      </article>
+
+      <article class="card wide" data-reveal>
+        <div class="card-text">
+          <span class="card-index" aria-hidden="true">05</span>
+          <h3 data-i18n="svc.vid.title">Video Editing &amp; Post</h3>
+          <p data-i18n="svc.vid.desc">Short-form reels, performance ad creatives, and brand films. Send us raw footage and receive color-graded, captioned edits ready to publish.</p>
+          <ul class="chips" role="list">
+            <li data-i18n="svc.vid.c1">Reels &amp; Shorts</li>
+            <li data-i18n="svc.vid.c2">Ad Creatives</li>
+            <li data-i18n="svc.vid.c3">Color &amp; Sound</li>
+          </ul>
+          <a href="#contact" data-service="Video editing"><span data-i18n="svc.vid.cta">Send us footage</span> <svg class="dir-arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="demo demo-video" aria-hidden="true">
+          <div class="frame">
+            <img src="images/service-camera.webp" width="1080" height="680" alt="" loading="lazy" decoding="async">
+            <img src="images/clip-2.webp" width="630" height="445" alt="" loading="lazy" decoding="async">
+            <span class="media-badge" data-i18n="svc.vid.badge">00:14:08 · 4K Grade</span>
+          </div>
+          <div class="tracks">
+            <div><i style="flex:5"></i><i style="flex:5"></i></div>
+            <div><i style="flex:3"></i><i style="flex:4"></i><i style="flex:2"></i></div>
+            <div><i style="flex:1"></i></div>
+            <b></b>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-reveal>
+        <div class="demo demo-media demo-media-top">
+          <img src="images/service-mobile.webp" width="1080" height="720" alt="Minimalist studio composition of matte smartphones ready for mobile-first brand content" data-i18n-alt="svc.soc.alt" loading="lazy" decoding="async">
+          <span class="media-badge" aria-hidden="true" data-i18n="svc.soc.badge">Editorial Calendar · Multi-Channel</span>
+        </div>
+        <div class="card-text">
+          <span class="card-index" aria-hidden="true">06</span>
+          <h3 data-i18n="svc.soc.title">Social Media</h3>
+          <p data-i18n="svc.soc.desc">A structured content calendar, restrained art direction tailored to your identity, and active day-to-day community management.</p>
+          <ul class="chips" role="list">
+            <li data-i18n="svc.soc.c1">Content Calendar</li>
+            <li data-i18n="svc.soc.c2">Visual Direction</li>
+            <li data-i18n="svc.soc.c3">Community Care</li>
+          </ul>
+          <a href="#contact" data-service="Social media"><span data-i18n="svc.soc.cta">Plan your content</span> <svg class="dir-arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section work" id="work">
+    <div class="wrap head">
+      <div>
+        <p class="tag" data-reveal data-i18n="work.tag">02 / Selected Work</p>
+        <h2 data-reveal data-i18n="work.title">Projects designed for clarity and impact</h2>
+      </div>
+      <div class="arrows" data-reveal>
+        <button type="button" aria-label="Previous project" data-i18n-aria="work.prev" data-dir="-1"><svg class="dir-arrow" aria-hidden="true"><use href="#arrow"/></svg></button>
+        <button type="button" aria-label="Next project" data-i18n-aria="work.next" data-dir="1"><svg class="dir-arrow" aria-hidden="true"><use href="#arrow"/></svg></button>
+      </div>
+    </div>
+    <div class="slider" data-reveal="media" tabindex="0" role="region" aria-label="Featured showcase projects" data-i18n-aria="work.sliderAria">
+      <article class="slide">
+        <img src="images/nexora.webp" width="1344" height="756" alt="Nexora dark SaaS landing page displaying an AI workflow orchestrator and pipeline efficiency chart" data-i18n-alt="work.nexora.alt" loading="lazy" decoding="async">
+        <div class="slide-meta">
+          <div class="slide-title">
+            <span class="slide-cat" data-i18n="work.nexora.cat">AI Automation SaaS</span>
+            <h3>Nexora</h3>
+          </div>
+          <p data-i18n="work.nexora.desc">Interactive product flagship letting technical buyers inspect a live automation workflow before reading a single paragraph.</p>
+          <ul role="list"><li data-i18n="tag.website">Website</li><li data-i18n="tag.automation">Automation</li><li data-i18n="tag.linkedinAds">LinkedIn Ads</li></ul>
+        </div>
+      </article>
+      <article class="slide">
+        <img src="images/velora.webp" width="1344" height="756" alt="Velora interior design studio website showcasing a limestone living room with an arched lakeside window" data-i18n-alt="work.velora.alt" loading="lazy" decoding="async">
+        <div class="slide-meta">
+          <div class="slide-title">
+            <span class="slide-cat" data-i18n="work.velora.cat">Architectural Interiors</span>
+            <h3>Velora</h3>
+          </div>
+          <p data-i18n="work.velora.desc">Editorial studio presence pairing full-bleed architectural photography with restrained typography so the spaces speak first.</p>
+          <ul role="list"><li data-i18n="tag.website">Website</li><li data-i18n="tag.social">Social Media</li><li data-i18n="tag.reviews">Google Reviews</li></ul>
+        </div>
+      </article>
+      <article class="slide">
+        <img src="images/eventhive.webp" width="1344" height="756" alt="EventHive website featuring dramatic light shafts across a brutalist concrete hall above live event listings" data-i18n-alt="work.eventhive.alt" loading="lazy" decoding="async">
+        <div class="slide-meta">
+          <div class="slide-title">
+            <span class="slide-cat" data-i18n="work.eventhive.cat">Cultural &amp; Live Events</span>
+            <h3>EventHive</h3>
+          </div>
+          <p data-i18n="work.eventhive.desc">High-contrast ticketing experience surfacing the next three dates directly on the opening screen for frictionless booking.</p>
+          <ul role="list"><li data-i18n="tag.website">Website</li><li data-i18n="tag.video">Video Editing</li><li data-i18n="tag.tiktokAds">TikTok Ads</li></ul>
+        </div>
+      </article>
+      <article class="slide">
+        <img src="images/kestrel.webp" width="1000" height="563" alt="Kestrel treasury software interface displaying net cashflow, runway metrics, and settlement activity" data-i18n-alt="work.kestrel.alt" loading="lazy" decoding="async">
+        <div class="slide-meta">
+          <div class="slide-title">
+            <span class="slide-cat" data-i18n="work.kestrel.cat">Corporate Treasury</span>
+            <h3>Kestrel</h3>
+          </div>
+          <p data-i18n="work.kestrel.desc">Executive finance application uniting cashflow visibility, runway forecasts, and payment approvals on one calm screen.</p>
+          <ul role="list"><li data-i18n="tag.webapp">Web App</li><li data-i18n="tag.automation">Automation</li></ul>
+        </div>
+      </article>
+    </div>
+    <div class="dots" data-reveal role="group" aria-label="Choose a project" data-i18n-aria="work.dotsAria"></div>
+    <p class="note" data-reveal data-i18n="work.note">Concept and showcase builds created to demonstrate our design and engineering standards.</p>
+  </section>
+
+  <section class="section wrap" id="studio">
+    <div class="studio-grid">
+      <div class="studio-copy">
+        <p class="tag" data-reveal data-i18n="studio.tag">03 / The Studio</p>
+        <h2 data-reveal data-i18n="studio.title">One integrated partner, zero fragmentation</h2>
+        <p class="studio-lead" data-reveal data-i18n="studio.lead">Growing businesses lose time and consistency juggling separate web freelancers, ad buyers, and video editors. Visora consolidates engineering, brand direction, and acquisition into one disciplined workflow.</p>
+        <ol class="pillars" role="list">
+          <li data-reveal>
+            <span class="pillar-num" aria-hidden="true">01</span>
+            <div>
+              <h3 data-i18n="studio.p1.title">Direct access to senior specialists</h3>
+              <p data-i18n="studio.p1.desc">You work directly with the engineers, designers, and strategists building your systems — without layers of handoffs.</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <span class="pillar-num" aria-hidden="true">02</span>
+            <div>
+              <h3 data-i18n="studio.p2.title">Cohesive brand and technical stack</h3>
+              <p data-i18n="studio.p2.desc">Your website, ad creatives, CRM automations, and social channels share one consistent identity and tracking architecture.</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <span class="pillar-num" aria-hidden="true">03</span>
+            <div>
+              <h3 data-i18n="studio.p3.title">100% ownership from day one</h3>
+              <p data-i18n="studio.p3.desc">Every codebase, domain, analytics property, ad account, and project file stays registered cleanly under your business.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="studio-visuals">
+        <figure class="studio-main" data-reveal="media">
+          <img src="images/studio-about.webp" width="1280" height="800" alt="Minimalist concrete and glass studio meeting room with natural light across a long timber table" data-i18n-alt="studio.img1Alt" loading="lazy" decoding="async">
+          <figcaption data-i18n="studio.caption">Strategy, Engineering &amp; Creative Direction</figcaption>
+        </figure>
+        <figure class="studio-sub" data-reveal="media">
+          <img src="images/studio-space.webp" width="1000" height="660" alt="Architectural dark steel and glass studio workspace corridor" data-i18n-alt="studio.img2Alt" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="process">
+    <div class="head">
+      <div>
+        <p class="tag" data-reveal data-i18n="process.tag">04 / Process</p>
+        <h2 data-reveal data-i18n="process.title">A clear, four-stage delivery model</h2>
+      </div>
+      <p data-reveal data-i18n="process.intro">Structured milestones, regular working previews, and transparent handoffs from initial audit through long-term growth.</p>
+    </div>
+    <ol class="steps" role="list">
+      <li data-reveal>
+        <div class="step-top">
+          <span class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></span>
+          <span class="step-num" aria-hidden="true">01</span>
+        </div>
+        <h3 data-i18n="process.s1.title">Discover</h3>
+        <p data-i18n="process.s1.desc">We audit your current presence, clarify commercial goals, and map the highest-leverage improvements.</p>
+        <span class="step-out" data-i18n="process.s1.out">Audit &amp; Roadmap</span>
+      </li>
+      <li data-reveal>
+        <div class="step-top">
+          <span class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.5 8.5 4.5-8.5 4.5L3.5 8zM3.5 12l8.5 4.5 8.5-4.5M3.5 16l8.5 4.5 8.5-4.5"/></svg></span>
+          <span class="step-num" aria-hidden="true">02</span>
+        </div>
+        <h3 data-i18n="process.s2.title">Build</h3>
+        <p data-i18n="process.s2.desc">We design, engineer, and connect your site, automations, and tracking — sharing live progress every step.</p>
+        <span class="step-out" data-i18n="process.s2.out">Design &amp; Engineering</span>
+      </li>
+      <li data-reveal>
+        <div class="step-top">
+          <span class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3.5 17 6-6 4 4 7-8m-5 0h5v5"/></svg></span>
+          <span class="step-num" aria-hidden="true">03</span>
+        </div>
+        <h3 data-i18n="process.s3.title">Grow</h3>
+        <p data-i18n="process.s3.desc">We launch campaigns, activate review and social systems, and refine conversion paths using real data.</p>
+        <span class="step-out" data-i18n="process.s3.out">Launch &amp; Acquisition</span>
+      </li>
+      <li data-reveal>
+        <div class="step-top">
+          <span class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 14v-2a7.5 7.5 0 0 1 15 0v2M4.5 13.5H7v5H5.5a1 1 0 0 1-1-1zm15 0H17v5h1.5a1 1 0 0 0 1-1zM18 18.5c0 1.5-1.5 2.5-4.5 2.5"/></svg></span>
+          <span class="step-num" aria-hidden="true">04</span>
+        </div>
+        <h3 data-i18n="process.s4.title">Support</h3>
+        <p data-i18n="process.s4.desc">We stay onboard to maintain performance, ship new pages or automations, and keep channels advancing.</p>
+        <span class="step-out" data-i18n="process.s4.out">Ongoing Retainer</span>
+      </li>
+    </ol>
+  </section>
+
+  <section class="section wrap faq-section" id="faq" aria-labelledby="faq-heading">
+    <div class="faq-grid">
+      <div class="faq-intro">
+        <p class="tag" data-reveal data-i18n="faq.tag">05 / Common Questions</p>
+        <h2 id="faq-heading" data-reveal data-i18n="faq.title">Practical answers before we begin</h2>
+        <p data-reveal><span data-i18n="faq.introPrefix">Have a specific technical or scope question? Write directly to</span> <a href="mailto:hello@visora.agency">hello@visora.agency</a>.</p>
+      </div>
+      <div class="accordion">
+        <details open data-reveal>
+          <summary data-i18n="faq.q1">Can we start with a single service instead of a full retainer?</summary>
+          <div class="faq-body">
+            <p data-i18n="faq.a1">Yes. Many clients begin with a focused website rebuild, an automation workflow, or a single ad channel before expanding into additional services once the foundation is performing.</p>
+          </div>
+        </details>
+        <details data-reveal>
+          <summary data-i18n="faq.q2">How long does a typical website or automation project take?</summary>
+          <div class="faq-body">
+            <p data-i18n="faq.a2">Focused marketing sites and chatbots usually launch within 2 to 4 weeks. Larger custom web applications or multi-channel launch systems typically span 5 to 8 weeks with weekly working previews.</p>
+          </div>
+        </details>
+        <details data-reveal>
+          <summary data-i18n="faq.q3">Do we own our website, source code, and advertising accounts?</summary>
+          <div class="faq-body">
+            <p data-i18n="faq.a3">Completely. Your domain, hosting, repository, analytics, and ad accounts are set up under your company credentials so you retain full ownership and historical data at all times.</p>
+          </div>
+        </details>
+        <details data-reveal>
+          <summary data-i18n="faq.q4">How do video editing and social media workflows operate?</summary>
+          <div class="faq-body">
+            <p data-i18n="faq.a4">You drop raw clips or assets into a shared workspace folder. We handle editing, pacing, color grading, captions, scheduling, and comment responses on an agreed monthly calendar.</p>
+          </div>
+        </details>
+        <details data-reveal>
+          <summary data-i18n="faq.q5">What happens after launch if we need updates or support?</summary>
+          <div class="faq-body">
+            <p data-i18n="faq.a5">We offer structured monthly support retainers covering uptime monitoring, performance maintenance, new landing pages, ad optimization, and ongoing automation adjustments — with under 24-hour response times.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="contact">
+    <div class="contact">
+      <div class="contact-text">
+        <p class="tag" data-reveal data-i18n="contact.tag">06 / Contact</p>
+        <h2 data-reveal data-i18n="contact.title">Let’s build your digital presence</h2>
+        <p data-reveal><span data-i18n="contact.introPrefix">Tell us what you need in a few lines, or write directly to</span> <a href="mailto:hello@visora.agency">hello@visora.agency</a>. <span data-i18n="contact.introSuffix">We respond within one business day.</span></p>
+        <figure class="contact-visual" data-reveal="media">
+          <img src="images/studio-contact.webp" width="1000" height="660" alt="Sunlit minimalist glass studio workspace with a laptop overlooking the city" data-i18n-alt="contact.imgAlt" loading="lazy" decoding="async">
+        </figure>
+      </div>
+      <form>
+        <div class="two" data-reveal>
+          <div class="field">
+            <label for="contact-name" data-i18n="form.name">Name</label>
+            <input id="contact-name" name="name" type="text" autocomplete="name" required maxlength="120" placeholder="Alex Morgan" data-i18n-placeholder="form.namePh">
+          </div>
+          <div class="field">
+            <label for="contact-email" data-i18n="form.email">Work email</label>
+            <input id="contact-email" name="email" type="email" inputmode="email" autocomplete="email" required maxlength="254" placeholder="alex@company.com" data-i18n-placeholder="form.emailPh">
+          </div>
+        </div>
+        <fieldset data-reveal>
+          <legend data-i18n="form.services">Which services are you interested in?</legend>
+          <div class="service-pills">
+            <input type="checkbox" id="svc-web" name="service" value="Website">
+            <label for="svc-web" data-i18n="pill.web">Website</label>
+
+            <input type="checkbox" id="svc-auto" name="service" value="Automation & chatbot">
+            <label for="svc-auto" data-i18n="pill.auto">Automation &amp; chatbot</label>
+
+            <input type="checkbox" id="svc-ads" name="service" value="Ads">
+            <label for="svc-ads" data-i18n="pill.ads">Performance ads</label>
+
+            <input type="checkbox" id="svc-reviews" name="service" value="Google reviews">
+            <label for="svc-reviews" data-i18n="pill.reviews">Google reviews</label>
+
+            <input type="checkbox" id="svc-video" name="service" value="Video editing">
+            <label for="svc-video" data-i18n="pill.video">Video editing</label>
+
+            <input type="checkbox" id="svc-social" name="service" value="Social media">
+            <label for="svc-social" data-i18n="pill.social">Social media</label>
+          </div>
+        </fieldset>
+        <div class="field" data-reveal>
+          <label for="contact-message" data-i18n="form.message">Project overview</label>
+          <textarea id="contact-message" name="message" rows="4" required maxlength="1500" placeholder="Share your goals, timeline, or current website URL..." data-i18n-placeholder="form.messagePh"></textarea>
+        </div>
+        <div class="form-actions" data-reveal>
+          <button type="submit" class="btn"><span data-i18n="form.submit">Draft project email</span> <svg class="dir-arrow" aria-hidden="true"><use href="#arrow"/></svg></button>
+          <p class="status" role="status" aria-live="polite" data-i18n="form.status">Opens your email client with the details pre-filled.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div class="foot-brand" data-reveal>
+      <a class="brand" href="#top" aria-label="Visora, back to top" data-i18n-aria="brand.aria">
+        <svg class="brand-mark" aria-hidden="true"><use href="#logo"/></svg>
+        <span class="brand-word">Visora</span>
+      </a>
+      <p data-i18n="footer.desc">IT solutions, digital products, and performance growth engineered under one senior team.</p>
+    </div>
+    <nav class="foot-col" data-reveal aria-label="Site sections" data-i18n-aria="footer.navAria">
+      <p class="foot-head" data-i18n="footer.navHead">Navigation</p>
+      <a href="#services" data-i18n="nav.services">Services</a>
+      <a href="#work" data-i18n="footer.work">Selected Work</a>
+      <a href="#studio" data-i18n="footer.studio">The Studio</a>
+      <a href="#process" data-i18n="nav.process">Process</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+    </nav>
+    <div class="foot-col" data-reveal>
+      <p class="foot-head" data-i18n="footer.contactHead">Direct Contact</p>
+      <a class="foot-email" href="mailto:hello@visora.agency">hello@visora.agency</a>
+      <p class="foot-meta" data-i18n="footer.reply">Response within 1 business day</p>
+    </div>
+  </div>
+  <div class="wrap legal" data-reveal>
+    <p data-i18n="footer.legal">© 2026 Visora. All rights reserved.</p>
+    <a class="back-top" href="#top"><span data-i18n="footer.top">Back to top</span> <svg aria-hidden="true"><use href="#arrow-up"/></svg></a>
+  </div>
+</footer>
+</body>
+</html>
