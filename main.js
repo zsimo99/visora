@@ -14,7 +14,7 @@ const TRANSLATIONS = {
     'brand.aria': 'Visora, back to top',
     'nav.aria': 'Primary',
     'nav.services': 'Services',
-    'nav.work': 'Work',
+    'nav.work': 'Solutions',
     'nav.studio': 'Studio',
     'nav.process': 'Process',
     'nav.faq': 'FAQ',
@@ -28,7 +28,7 @@ const TRANSLATIONS = {
     'hero.line2': 'Your Presence Online',
     'hero.lead': 'Websites, AI automations, paid acquisition, Google reviews, video production, and social media — engineered and managed by one accountable team.',
     'hero.cta': 'Start a project',
-    'hero.secondary': 'Explore our work',
+    'hero.secondary': 'Explore what we build',
     'screen.navCta': 'Get in touch',
     'screen.line1': 'A Stronger',
     'screen.line2': 'Digital Presence',
@@ -96,25 +96,126 @@ const TRANSLATIONS = {
     'svc.soc.c2': 'Visual Direction',
     'svc.soc.c3': 'Community Care',
     'svc.soc.cta': 'Plan your content',
-    'work.tag': 'Selected Work',
-    'work.title': 'Projects designed for clarity and impact',
-    'work.prev': 'Previous project',
-    'work.next': 'Next project',
-    'work.sliderAria': 'Featured showcase projects',
-    'work.dotsAria': 'Choose a project',
-    'work.nexora.alt': 'Nexora dark SaaS landing page displaying an AI workflow orchestrator and pipeline efficiency chart',
-    'work.nexora.cat': 'AI Automation SaaS',
-    'work.nexora.desc': 'Interactive product flagship letting technical buyers inspect a live automation workflow before reading a single paragraph.',
-    'work.velora.alt': 'Velora interior design studio website showcasing a limestone living room with an arched lakeside window',
-    'work.velora.cat': 'Architectural Interiors',
-    'work.velora.desc': 'Editorial studio presence pairing full-bleed architectural photography with restrained typography so the spaces speak first.',
-    'work.eventhive.alt': 'EventHive website featuring dramatic light shafts across a brutalist concrete hall above live event listings',
-    'work.eventhive.cat': 'Cultural & Live Events',
-    'work.eventhive.desc': 'High-contrast ticketing experience surfacing the next three dates directly on the opening screen for frictionless booking.',
-    'work.kestrel.alt': 'Kestrel treasury software interface displaying net cashflow, runway metrics, and settlement activity',
-    'work.kestrel.cat': 'Corporate Treasury',
-    'work.kestrel.desc': 'Executive finance application uniting cashflow visibility, runway forecasts, and payment approvals on one calm screen.',
-    'work.note': 'Concept and showcase builds created to demonstrate our design and engineering standards.',
+    'lab.tag': 'Capability Lab',
+    'lab.title': 'Test what we engineer, right here',
+    'lab.intro': 'Instead of static case studies, interact with three working slices of the websites, AI agents, and growth systems we build.',
+    'lab.tablistAria': 'Interactive capability demos',
+    'lab.tab.web': '01 · Website & Speed',
+    'lab.tab.ai': '02 · Live AI Agent',
+    'lab.tab.growth': '03 · Growth Stack Builder',
+    'lab.web.modeAria': 'Website build mode',
+    'lab.web.legacy': 'Typical Template',
+    'lab.web.visora': 'Visora Build',
+    'lab.web.deviceAria': 'Preview device',
+    'lab.web.desktop': 'Desktop',
+    'lab.web.mobile': 'Mobile',
+    'lab.web.replay': 'Replay load',
+    'lab.web.loadingLegacy': 'Loading 38 scripts & 4.2 MB theme media…',
+    'lab.web.legacyBanner': '4.2 MB unoptimized banner · CLS +0.34 shift',
+    'lab.web.popupTag': 'WAIT! 10% OFF',
+    'lab.web.popupClose': 'Dismiss demo popup',
+    'lab.web.legacyPopup': 'Subscribe before you browse — blocking content',
+    'lab.web.cookieBar': 'Cookie banner + 6 third-party trackers still loading…',
+    'lab.web.vPill': 'Book now',
+    'lab.web.vKicker': 'Instant clarity · 0.00 layout shift',
+    'lab.web.vTitle': 'High-trust value above the fold, built to convert on mobile',
+    'lab.web.vCta': 'Start inquiry',
+    'lab.web.vWidget': 'Instant booking',
+    'lab.web.slotsAria': 'Demo booking slots',
+    'lab.web.slotResp': '12ms response',
+    'lab.web.badgeFast': '0.6s LCP',
+    'lab.web.badgeSeo': 'Technical SEO',
+    'lab.web.badgeA11y': 'WCAG AA',
+    'lab.web.reqVisora': '9 requests · 310 KB',
+    'lab.web.reqLegacy': '64 requests · 4.9 MB',
+    'lab.web.reqLoading': 'Fetching 64 requests…',
+    'lab.web.clsVisora': 'CLS 0.00 · Stable',
+    'lab.web.clsLegacy': 'CLS 0.34 · Layout shift',
+    'lab.web.auditHead': 'LIGHTHOUSE & CORE WEB VITALS',
+    'lab.web.verdictPass': 'Passed · Core Web Vitals',
+    'lab.web.verdictFail': 'Failed · High bounce risk',
+    'lab.web.verdictRun': 'Measuring live load…',
+    'lab.web.gPerf': 'Performance',
+    'lab.web.gSeo': 'SEO',
+    'lab.web.gA11y': 'Accessibility',
+    'lab.web.gBp': 'Best Practices',
+    'lab.web.cwvLcp': 'Largest Paint (LCP)',
+    'lab.web.cwvCls': 'Layout Shift (CLS)',
+    'lab.web.cwvInp': 'Input Delay (INP)',
+    'lab.web.cwvWeight': 'Page Weight',
+    'lab.web.vDiff1': 'Clean hand-crafted HTML/CSS with zero bloated page builders',
+    'lab.web.vDiff2': 'Preloaded WebP media & locked aspect ratios prevent layout shift',
+    'lab.web.vDiff3': 'Direct mobile-first CTA path maximizes conversion on paid traffic',
+    'lab.web.lDiff1': 'Heavy theme plugins block rendering for seconds on mobile networks',
+    'lab.web.lDiff2': 'Uncompressed banners & late popups shove content mid-tap (CLS 0.34)',
+    'lab.web.lDiff3': 'Slow loads burn paid ad clicks before visitors ever see your offer',
+    'lab.web.cta': 'Upgrade your website',
+    'lab.ai.header': 'Visora AI Agent · Live Simulation',
+    'lab.ai.reset': 'Reset',
+    'lab.ai.pick': 'Click a customer message to test the agent:',
+    'lab.ai.welcome': 'Hello! I am the Visora automated concierge. Click any customer question below to watch the live reply and backend workflow execute.',
+    'lab.ai.p1': 'Can I book a consultation Saturday at 10:30?',
+    'lab.ai.p2': 'We need a website, ads, and video editing together.',
+    'lab.ai.p3': 'Can this bot reply in English, French, and Arabic?',
+    'lab.ai.r1': 'Saturday at 10:30 is available. I have reserved your slot and sent the calendar invite—would you like to share your current website URL ahead of the call?',
+    'lab.ai.r2': 'Yes—our senior team handles web engineering, multi-channel paid ads, and video post-production under one unified plan. Typical launch is 3 to 5 weeks with weekly working previews.',
+    'lab.ai.r3': 'Yes! Our AI agents detect visitor language automatically and reply fluently in English, French, and Arabic (including RTL layouts) while syncing every lead cleanly to your CRM.',
+    'lab.ai.traceHead': 'BACKEND AUTOMATION TRACE',
+    'lab.ai.idle': 'Standing by',
+    'lab.ai.running': 'Executing...',
+    'lab.ai.complete': 'Workflow complete',
+    'lab.ai.s1t': 'Intent & Language Detected',
+    'lab.ai.s1d': 'Classifies inquiry type, urgency, and visitor language in under 200ms.',
+    'lab.ai.s2t': 'CRM Lead Profile Synced',
+    'lab.ai.s2d': 'Creates a structured deal record with tags and conversation context.',
+    'lab.ai.s3t': 'Workflow Action Executed',
+    'lab.ai.s3d': 'Checks live calendar slots or attaches the right service scope.',
+    'lab.ai.s4t': 'Instant Team Alert Sent',
+    'lab.ai.s4d': 'Delivers a clean summary to your email, Slack, or WhatsApp.',
+    'lab.ai.d1_book': 'Intent: Booking · Saturday 10:30 · Language: EN',
+    'lab.ai.d2_book': 'Lead #VS-482 created in CRM · Stage: Consultation',
+    'lab.ai.d3_book': 'Calendar API: Saturday 10:30 locked & invite queued',
+    'lab.ai.d4_book': 'Notification dispatched to team inbox & WhatsApp',
+    'lab.ai.d1_bundle': 'Intent: Multi-Service Scope · Web + Ads + Video',
+    'lab.ai.d2_bundle': 'Lead #VS-483 tagged: Integrated Growth Retainer',
+    'lab.ai.d3_bundle': 'Attached 3–5 week roadmap template & discovery link',
+    'lab.ai.d4_bundle': 'Assigned directly to senior engineering & ads leads',
+    'lab.ai.d1_lang': 'Intent: Multilingual Capability · EN / FR / AR',
+    'lab.ai.d2_lang': 'Lead #VS-484 enriched · Preference: Multilingual + RTL',
+    'lab.ai.d3_lang': 'Loaded localized knowledge base & tone rules',
+    'lab.ai.d4_lang': 'Summary logged with zero manual handoff required',
+    'lab.ai.cta': 'Automate your leads',
+    'lab.sim.pick': 'Toggle the levers you want in your system',
+    'lab.sim.l1t': 'Conversion Website',
+    'lab.sim.l1d': 'Fast landing pages & clean tracking',
+    'lab.sim.l2t': 'Multi-Channel Paid Ads',
+    'lab.sim.l2d': 'Google, Meta, TikTok & LinkedIn',
+    'lab.sim.l3t': '24/7 AI Lead Assistant',
+    'lab.sim.l3d': 'Instant answers, booking & CRM sync',
+    'lab.sim.l4t': 'Short-Form Video & Social',
+    'lab.sim.l4d': 'Edited reels, ad creatives & calendar',
+    'lab.sim.l5t': 'Automated Google Reviews',
+    'lab.sim.l5d': 'Post-service invites & local SEO',
+    'lab.sim.outHead': 'SYSTEM COVERAGE DIAGNOSTIC',
+    'lab.sim.activeSuffix': 'Active',
+    'lab.sim.b1': 'Audience Reach & Traffic',
+    'lab.sim.b2': 'Visitor-to-Lead Capture',
+    'lab.sim.b3': 'Social Proof & Local Trust',
+    'lab.sim.b4': 'Attribution & System Cohesion',
+    'lab.sim.lvlStrong': 'Strong',
+    'lab.sim.lvlSolid': 'Solid',
+    'lab.sim.lvlFocused': 'Focused',
+    'lab.sim.lvlIdle': 'Not included',
+    'lab.sim.lvlInstant': 'Instant 24/7',
+    'lab.sim.lvlStandard': 'Form-only',
+    'lab.sim.lvlCompound': 'Compounding',
+    'lab.sim.lvlEndToEnd': 'End-to-End',
+    'lab.sim.lvlModular': 'Modular',
+    'lab.sim.summaryFull': 'Full-funnel coverage: ads and reels bring traffic, your website and AI assistant convert visitors 24/7, and automated reviews compound trust.',
+    'lab.sim.summaryGrowth': 'Balanced multi-channel system combining conversion infrastructure with active demand generation under one team.',
+    'lab.sim.summaryFocus': 'Focused standalone engagement—ideal for fixing your highest-leverage bottleneck first before expanding.',
+    'lab.sim.summaryEmpty': 'Toggle one or more capabilities on the left to preview how they combine into your system.',
+    'lab.sim.cta': 'Request this custom stack',
     'tag.website': 'Website',
     'tag.webapp': 'Web App',
     'tag.automation': 'Automation',
@@ -183,13 +284,14 @@ const TRANSLATIONS = {
     'form.messagePh': 'Share your goals, timeline, or current website URL...',
     'form.submit': 'Draft project email',
     'form.status': 'Opens your email client with the details pre-filled.',
+    'form.prefilled': 'Selected services pre-filled above — add a few lines about your project.',
     'form.sent': 'Your email app should now be open, ready to send. If nothing opened, write to hello@visora.agency.',
     'form.subjectPrefix': 'Project inquiry from',
     'form.servicesPrefix': 'Services',
     'footer.desc': 'IT solutions, digital products, and performance growth engineered under one senior team.',
     'footer.navAria': 'Site sections',
     'footer.navHead': 'Navigation',
-    'footer.work': 'Selected Work',
+    'footer.work': 'Solutions',
     'footer.studio': 'The Studio',
     'footer.contactHead': 'Direct Contact',
     'footer.reply': 'Response within 1 business day',
@@ -204,7 +306,7 @@ const TRANSLATIONS = {
     'brand.aria': 'Visora, retour en haut',
     'nav.aria': 'Navigation principale',
     'nav.services': 'Services',
-    'nav.work': 'Réalisations',
+    'nav.work': 'Solutions',
     'nav.studio': 'Studio',
     'nav.process': 'Méthode',
     'nav.faq': 'FAQ',
@@ -218,7 +320,7 @@ const TRANSLATIONS = {
     'hero.line2': 'Votre présence en ligne',
     'hero.lead': 'Sites web, automatisations IA, acquisition payante, avis Google, production vidéo et réseaux sociaux — conçus et pilotés par une seule équipe dédiée.',
     'hero.cta': 'Démarrer un projet',
-    'hero.secondary': 'Voir nos réalisations',
+    'hero.secondary': 'Voir ce que nous bâtissons',
     'screen.navCta': 'Contact',
     'screen.line1': 'Une Présence',
     'screen.line2': 'Digitale Plus Forte',
@@ -286,25 +388,126 @@ const TRANSLATIONS = {
     'svc.soc.c2': 'Direction visuelle',
     'svc.soc.c3': 'Gestion communauté',
     'svc.soc.cta': 'Planifier vos contenus',
-    'work.tag': 'Réalisations',
-    'work.title': 'Des projets pensés pour la clarté et l’impact',
-    'work.prev': 'Projet précédent',
-    'work.next': 'Projet suivant',
-    'work.sliderAria': 'Sélection de projets',
-    'work.dotsAria': 'Choisir un projet',
-    'work.nexora.alt': 'Page d’accueil Nexora présentant un orchestrateur de workflows IA et un graphique de performance',
-    'work.nexora.cat': 'SaaS Automatisation IA',
-    'work.nexora.desc': 'Vitrine produit interactive permettant aux décideurs techniques d’observer un workflow en action avant même de lire un paragraphe.',
-    'work.velora.alt': 'Site du studio Velora mettant en avant un salon en pierre avec fenêtre cintrée sur un lac',
-    'work.velora.cat': 'Architecture intérieure',
-    'work.velora.desc': 'Présence digitale éditoriale mêlant photographie architecturale plein cadre et typographie sobre pour laisser l’espace convaincre.',
-    'work.eventhive.alt': 'Site EventHive présentant des faisceaux lumineux dans un hall en béton au-dessus des prochains événements',
-    'work.eventhive.cat': 'Événements & Culture',
-    'work.eventhive.desc': 'Plateforme de billetterie à fort contraste affichant les trois prochaines dates dès l’écran d’accueil pour une réservation immédiate.',
-    'work.kestrel.alt': 'Interface financière Kestrel présentant la trésorerie nette, l’horizon financier et les mouvements récents',
-    'work.kestrel.cat': 'Trésorerie d’entreprise',
-    'work.kestrel.desc': 'Application financière réunissant suivi de trésorerie, prévisions et validations de paiements sur un écran clair et apaisé.',
-    'work.note': 'Projets concepts et démonstrateurs réalisés pour illustrer notre niveau d’exigence en design et ingénierie.',
+    'lab.tag': 'Labo Interactif',
+    'lab.title': 'Testez notre ingénierie, directement ici',
+    'lab.intro': 'Au lieu de captures statiques, manipulez trois démonstrateurs vivants des sites web, agents IA et moteurs d’acquisition que nous concevons.',
+    'lab.tablistAria': 'Démonstrateurs interactifs',
+    'lab.tab.web': '01 · Site & Performance',
+    'lab.tab.ai': '02 · Agent IA en Direct',
+    'lab.tab.growth': '03 · Simulateur de Stack',
+    'lab.web.modeAria': 'Mode d’affichage du site',
+    'lab.web.legacy': 'Template Classique',
+    'lab.web.visora': 'Standard Visora',
+    'lab.web.deviceAria': 'Aperçu appareil',
+    'lab.web.desktop': 'Bureau',
+    'lab.web.mobile': 'Mobile',
+    'lab.web.replay': 'Rejouer le test',
+    'lab.web.loadingLegacy': 'Chargement de 38 scripts et 4,2 Mo de médias…',
+    'lab.web.legacyBanner': 'Bannière 4,2 Mo non optimisée · décalage CLS +0,34',
+    'lab.web.popupTag': 'ATTENDEZ ! -10 %',
+    'lab.web.popupClose': 'Fermer la popup de démonstration',
+    'lab.web.legacyPopup': 'Inscrivez-vous avant de visiter — bloque l’action',
+    'lab.web.cookieBar': 'Bandeau cookies + 6 traceurs tiers en cours de chargement…',
+    'lab.web.vPill': 'Réserver',
+    'lab.web.vKicker': 'Clarté immédiate · 0,00 décalage',
+    'lab.web.vTitle': 'Proposition de valeur nette dès l’ouverture, pensée pour mobile',
+    'lab.web.vCta': 'Démarrer',
+    'lab.web.vWidget': 'Réservation directe',
+    'lab.web.slotsAria': 'Créneaux de démonstration',
+    'lab.web.slotResp': 'réponse 12 ms',
+    'lab.web.badgeFast': '0,6s LCP',
+    'lab.web.badgeSeo': 'SEO technique',
+    'lab.web.badgeA11y': 'WCAG AA',
+    'lab.web.reqVisora': '9 requêtes · 310 Ko',
+    'lab.web.reqLegacy': '64 requêtes · 4,9 Mo',
+    'lab.web.reqLoading': 'Téléchargement de 64 requêtes…',
+    'lab.web.clsVisora': 'CLS 0,00 · Stable',
+    'lab.web.clsLegacy': 'CLS 0,34 · Décalage visuel',
+    'lab.web.auditHead': 'LIGHTHOUSE & CORE WEB VITALS',
+    'lab.web.verdictPass': 'Validé · Core Web Vitals',
+    'lab.web.verdictFail': 'Échec · Fort taux de rebond',
+    'lab.web.verdictRun': 'Mesure en direct…',
+    'lab.web.gPerf': 'Performance',
+    'lab.web.gSeo': 'SEO',
+    'lab.web.gA11y': 'Accessibilité',
+    'lab.web.gBp': 'Bonnes pratiques',
+    'lab.web.cwvLcp': 'Affichage principal (LCP)',
+    'lab.web.cwvCls': 'Stabilité visuelle (CLS)',
+    'lab.web.cwvInp': 'Réactivité (INP)',
+    'lab.web.cwvWeight': 'Poids total',
+    'lab.web.vDiff1': 'Code HTML/CSS sur mesure sans constructeurs de pages lourds',
+    'lab.web.vDiff2': 'Médias WebP préchargés et ratios verrouillés sans saut visuel',
+    'lab.web.vDiff3': 'Parcours mobile direct qui rentabilise chaque clic publicitaire',
+    'lab.web.lDiff1': 'Plugins de thème lourds qui bloquent l’affichage sur réseau mobile',
+    'lab.web.lDiff2': 'Bannières lourdes et popups tardives décalent la page (CLS 0,34)',
+    'lab.web.lDiff3': 'La lenteur fait fuir vos prospects avant même qu’ils voient l’offre',
+    'lab.web.cta': 'Moderniser votre site',
+    'lab.ai.header': 'Agent IA Visora · Simulation Live',
+    'lab.ai.reset': 'Réinitialiser',
+    'lab.ai.pick': 'Cliquez sur une question client pour tester l’agent :',
+    'lab.ai.welcome': 'Bonjour ! Je suis le concierge automatisé Visora. Cliquez sur une question ci-dessous pour observer la réponse et le workflow backend en direct.',
+    'lab.ai.p1': 'Puis-je réserver un appel samedi à 10h30 ?',
+    'lab.ai.p2': 'Nous voulons combiner site web, Ads et montage vidéo.',
+    'lab.ai.p3': 'Cet agent peut-il répondre en français, anglais et arabe ?',
+    'lab.ai.r1': 'Samedi à 10h30 est disponible. J’ai bloqué le créneau et envoyé l’invitation calendrier — souhaitez-vous partager l’URL de votre site actuel avant l’échange ?',
+    'lab.ai.r2': 'Oui, notre équipe senior réunit développement web, campagnes publicitaires et post-production vidéo dans un seul plan. Comptez 3 à 5 semaines avec des aperçus hebdomadaires.',
+    'lab.ai.r3': 'Tout à fait ! Nos agents détectent la langue automatiquement et répondent avec fluidité en français, anglais et arabe (RTL inclus) tout en synchronisant chaque prospect dans votre CRM.',
+    'lab.ai.traceHead': 'EXÉCUTION BACKEND EN DIRECT',
+    'lab.ai.idle': 'En attente',
+    'lab.ai.running': 'Exécution...',
+    'lab.ai.complete': 'Workflow exécuté',
+    'lab.ai.s1t': 'Intention & langue détectées',
+    'lab.ai.s1d': 'Identifie le besoin, l’urgence et la langue en moins de 200 ms.',
+    'lab.ai.s2t': 'Fiche prospect synchronisée au CRM',
+    'lab.ai.s2d': 'Crée une opportunité structurée avec tags et contexte.',
+    'lab.ai.s3t': 'Action métier exécutée',
+    'lab.ai.s3d': 'Vérifie l’agenda en temps réel ou prépare le bon périmètre.',
+    'lab.ai.s4t': 'Notification équipe envoyée',
+    'lab.ai.s4d': 'Transmet un résumé clair par email, Slack ou WhatsApp.',
+    'lab.ai.d1_book': 'Intention : Réservation · Samedi 10h30 · Langue : FR',
+    'lab.ai.d2_book': 'Lead #VS-482 créé dans le CRM · Étape : Rendez-vous',
+    'lab.ai.d3_book': 'API Agenda : créneau 10h30 bloqué & invitation envoyée',
+    'lab.ai.d4_book': 'Alerte transmise par email et WhatsApp à l’équipe',
+    'lab.ai.d1_bundle': 'Intention : Dispositif global · Web + Ads + Vidéo',
+    'lab.ai.d2_bundle': 'Lead #VS-483 tagué : Accompagnement Croissance',
+    'lab.ai.d3_bundle': 'Feuille de route 3–5 semaines & lien agenda attachés',
+    'lab.ai.d4_bundle': 'Assigné directement aux responsables tech & Ads',
+    'lab.ai.d1_lang': 'Intention : Support multilingue · FR / EN / AR',
+    'lab.ai.d2_lang': 'Lead #VS-484 enrichi · Préférence : Multilingue + RTL',
+    'lab.ai.d3_lang': 'Base de connaissances localisée & ton de marque chargés',
+    'lab.ai.d4_lang': 'Résumé archivé sans aucune ressaisie manuelle',
+    'lab.ai.cta': 'Automatiser vos leads',
+    'lab.sim.pick': 'Activez les leviers à intégrer dans votre système',
+    'lab.sim.l1t': 'Site orienté conversion',
+    'lab.sim.l1d': 'Pages rapides & mesure fiable',
+    'lab.sim.l2t': 'Publicité multi-canaux',
+    'lab.sim.l2d': 'Google, Meta, TikTok & LinkedIn',
+    'lab.sim.l3t': 'Assistant IA 24/7',
+    'lab.sim.l3d': 'Réponses, réservations & synchro CRM',
+    'lab.sim.l4t': 'Vidéo courte & Réseaux sociaux',
+    'lab.sim.l4d': 'Reels montés, créas Ads & calendrier',
+    'lab.sim.l5t': 'Avis Google automatisés',
+    'lab.sim.l5d': 'Invitations post-prestation & SEO local',
+    'lab.sim.outHead': 'DIAGNOSTIC DE COUVERTURE',
+    'lab.sim.activeSuffix': 'actifs',
+    'lab.sim.b1': 'Portée & trafic qualifié',
+    'lab.sim.b2': 'Capture des leads',
+    'lab.sim.b3': 'Preuve sociale & confiance locale',
+    'lab.sim.b4': 'Attribution & cohérence globale',
+    'lab.sim.lvlStrong': 'Élevée',
+    'lab.sim.lvlSolid': 'Solide',
+    'lab.sim.lvlFocused': 'Ciblée',
+    'lab.sim.lvlIdle': 'Non inclus',
+    'lab.sim.lvlInstant': 'Instantanée 24/7',
+    'lab.sim.lvlStandard': 'Formulaire seul',
+    'lab.sim.lvlCompound': 'Cumulatif',
+    'lab.sim.lvlEndToEnd': 'De bout en bout',
+    'lab.sim.lvlModular': 'Modulaire',
+    'lab.sim.summaryFull': 'Couverture complète : publicités et reels génèrent le trafic, votre site et l’agent IA convertissent 24h/24 et les avis Google consolident la confiance.',
+    'lab.sim.summaryGrowth': 'Dispositif équilibré associant socle de conversion et acquisition active pilotés par la même équipe.',
+    'lab.sim.summaryFocus': 'Intervention ciblée — idéale pour débloquer votre priorité numéro un avant d’élargir le périmètre.',
+    'lab.sim.summaryEmpty': 'Activez un ou plusieurs leviers à gauche pour visualiser votre architecture sur mesure.',
+    'lab.sim.cta': 'Demander ce dispositif',
     'tag.website': 'Site web',
     'tag.webapp': 'App web',
     'tag.automation': 'Automatisation',
@@ -373,13 +576,14 @@ const TRANSLATIONS = {
     'form.messagePh': 'Partagez vos objectifs, votre calendrier ou l’URL de votre site actuel...',
     'form.submit': 'Préparer l’email du projet',
     'form.status': 'Ouvre votre messagerie avec le message pré-rempli.',
+    'form.prefilled': 'Services pré-sélectionnés ci-dessus — ajoutez quelques lignes sur votre projet.',
     'form.sent': 'Votre messagerie devrait être ouverte, prête à l’envoi. Sinon, écrivez directement à hello@visora.agency.',
     'form.subjectPrefix': 'Demande de projet de',
     'form.servicesPrefix': 'Services',
     'footer.desc': 'Solutions IT, produits digitaux et croissance mesurable pilotés par une seule équipe senior.',
     'footer.navAria': 'Sections du site',
     'footer.navHead': 'Navigation',
-    'footer.work': 'Réalisations',
+    'footer.work': 'Solutions',
     'footer.studio': 'Le Studio',
     'footer.contactHead': 'Contact direct',
     'footer.reply': 'Réponse sous 1 jour ouvré',
@@ -394,7 +598,7 @@ const TRANSLATIONS = {
     'brand.aria': 'Visora، العودة إلى الأعلى',
     'nav.aria': 'القائمة الرئيسية',
     'nav.services': 'الخدمات',
-    'nav.work': 'الأعمال',
+    'nav.work': 'الحلول',
     'nav.studio': 'الاستوديو',
     'nav.process': 'منهجيتنا',
     'nav.faq': 'الأسئلة الشائعة',
@@ -408,7 +612,7 @@ const TRANSLATIONS = {
     'hero.line2': 'حضورك الرقمي باحترافية',
     'hero.lead': 'المواقع الإلكترونية، الأتمتة وروبوتات المحادثة، الإعلانات الممولة، تقييمات جوجل، مونتاج الفيديو وإدارة التواصل الاجتماعي — يصممها ويديرها فريق واحد متكامل.',
     'hero.cta': 'ابدأ مشروعك',
-    'hero.secondary': 'استعرض أعمالنا',
+    'hero.secondary': 'استكشف ما نبنيه',
     'screen.navCta': 'تواصل معنا',
     'screen.line1': 'حضور رقمي',
     'screen.line2': 'أقوى لعلامتك',
@@ -476,25 +680,126 @@ const TRANSLATIONS = {
     'svc.soc.c2': 'توجيه بصري',
     'svc.soc.c3': 'إدارة التفاعل',
     'svc.soc.cta': 'خطّط لمحتواك',
-    'work.tag': 'أعمال مختارة',
-    'work.title': 'مشاريع صُمّمت للوضوح والأثر الملموس',
-    'work.prev': 'المشروع السابق',
-    'work.next': 'المشروع التالي',
-    'work.sliderAria': 'مشاريع مختارة',
-    'work.dotsAria': 'اختر مشروعاً',
-    'work.nexora.alt': 'واجهة منصة Nexora للأتمتة بالذكاء الاصطناعي تعرض مخطط سير العمل ومؤشر الكفاءة',
-    'work.nexora.cat': 'منصة أتمتة ذكية SaaS',
-    'work.nexora.desc': 'واجهة منتج تفاعلية تتيح للعملاء التقنيين معاينة سير عمل مؤتمت مباشرة قبل قراءة أي فقرة نصية.',
-    'work.velora.alt': 'موقع استوديو Velora للتصميم الداخلي يعرض غرفة معيشة حجرية بنافذة مقوسة مطلة على بحيرة',
-    'work.velora.cat': 'تصميم معماري وداخلي',
-    'work.velora.desc': 'حضور رقمي تحريري يجمع بين التصوير المعماري الكامل والطباعة الهادئة لتتحدث المساحات عن جودة الاستوديو.',
-    'work.eventhive.alt': 'موقع EventHive يعرض إضاءة معمارية في قاعة خرسانية فوق قائمة الفعاليات القادمة',
-    'work.eventhive.cat': 'فعاليات وعروض ثقافية',
-    'work.eventhive.desc': 'تجربة حجز واضحة تُظهر المواعيد الثلاثة القادمة مباشرة في الشاشة الأولى لتسهيل الحجز الفوري.',
-    'work.kestrel.alt': 'تطبيق Kestrel لإدارة الخزينة المالية يعرض التدفق النقدي والعمليات الحديثة',
-    'work.kestrel.cat': 'إدارة الخزينة للشركات',
-    'work.kestrel.desc': 'تطبيق مالي تنفيذي يوحّد رؤية التدفقات النقدية وتوقعات السيولة والموافقات ضمن شاشة هادئة واحدة.',
-    'work.note': 'مشاريع نموذجية واستعراضية صُمّمت لإبراز معاييرنا في التصميم والهندسة.',
+    'lab.tag': 'المختبر التفاعلي',
+    'lab.title': 'جرّب ما نُهندسه مباشرة هنا',
+    'lab.intro': 'بدلاً من اللقطات الثابتة، تفاعل مع ثلاث تجارب حيّة للمواقع والمساعدات الذكية ومنظومات النمو التي نبنيها.',
+    'lab.tablistAria': 'تجارب القدرات التفاعلية',
+    'lab.tab.web': '01 · الموقع والسرعة',
+    'lab.tab.ai': '02 · المساعد الذكي الحي',
+    'lab.tab.growth': '03 · مُصمّم منظومة النمو',
+    'lab.web.modeAria': 'وضع معاينة الموقع',
+    'lab.web.legacy': 'قالب تقليدي',
+    'lab.web.visora': 'معيار Visora',
+    'lab.web.deviceAria': 'معاينة الجهاز',
+    'lab.web.desktop': 'حاسوب',
+    'lab.web.mobile': 'هاتف',
+    'lab.web.replay': 'إعادة اختبار السرعة',
+    'lab.web.loadingLegacy': 'جارٍ تحميل 38 سكربت و4.2 ميجابايت من الوسائط…',
+    'lab.web.legacyBanner': 'صورة ضخمة 4.2 ميجابايت · اهتزاز تخطيط CLS +0.34',
+    'lab.web.popupTag': 'انتظر! خصم 10%',
+    'lab.web.popupClose': 'إغلاق النافذة التجريبية',
+    'lab.web.legacyPopup': 'اشترك قبل التصفح — نافذة تحجب المحتوى',
+    'lab.web.cookieBar': 'شريط ملفات الارتباط + 6 أدوات تتبع ثقيلة قيد التحميل…',
+    'lab.web.vPill': 'احجز الآن',
+    'lab.web.vKicker': 'وضوح فوري · ثبات تخطيط 0.00',
+    'lab.web.vTitle': 'قيمة عالية الثقة من اللحظة الأولى، مُصممة للتحويل على الهاتف',
+    'lab.web.vCta': 'ابدأ طلبك',
+    'lab.web.vWidget': 'حجز فوري',
+    'lab.web.slotsAria': 'مواعيد الحجز التجريبية',
+    'lab.web.slotResp': 'استجابة 12 مللي ث',
+    'lab.web.badgeFast': '0.6ث LCP',
+    'lab.web.badgeSeo': 'SEO تقني',
+    'lab.web.badgeA11y': 'WCAG AA',
+    'lab.web.reqVisora': '9 طلبات · 310 كيلوبايت',
+    'lab.web.reqLegacy': '64 طلباً · 4.9 ميجابايت',
+    'lab.web.reqLoading': 'جارٍ جلب 64 طلباً…',
+    'lab.web.clsVisora': 'CLS 0.00 · ثابت تماماً',
+    'lab.web.clsLegacy': 'CLS 0.34 · اهتزاز تخطيط',
+    'lab.web.auditHead': 'مؤشرات LIGHTHOUSE وCORE WEB VITALS',
+    'lab.web.verdictPass': 'ناجح · مؤشرات ويب مثالية',
+    'lab.web.verdictFail': 'فشل · خطر ارتداد مرتفع',
+    'lab.web.verdictRun': 'جارٍ قياس التحميل…',
+    'lab.web.gPerf': 'الأداء',
+    'lab.web.gSeo': 'تحسين البحث',
+    'lab.web.gA11y': 'إتاحة الوصول',
+    'lab.web.gBp': 'أفضل الممارسات',
+    'lab.web.cwvLcp': 'أكبر عنصر (LCP)',
+    'lab.web.cwvCls': 'ثبات التخطيط (CLS)',
+    'lab.web.cwvInp': 'سرعة الاستجابة (INP)',
+    'lab.web.cwvWeight': 'وزن الصفحة',
+    'lab.web.vDiff1': 'شيفرة HTML/CSS مخصصة ونظيفة دون قوالب ثقيلة',
+    'lab.web.vDiff2': 'وسائط WebP محمّلة مسبقاً وأبعاد ثابتة تمنع أي اهتزاز',
+    'lab.web.vDiff3': 'مسار تحويل مباشر على الهاتف يعظّم عائد الإعلانات الممولة',
+    'lab.web.lDiff1': 'إضافات القوالب الثقيلة تؤخر عرض الصفحة لثوانٍ على الهاتف',
+    'lab.web.lDiff2': 'الصور الضخمة والنوافذ المتأخرة تدفع العناصر أثناء النقر (CLS 0.34)',
+    'lab.web.lDiff3': 'بطء التحميل يُهدر نقرات الإعلانات قبل أن يرى العميل عرضك',
+    'lab.web.cta': 'طوّر موقعك الآن',
+    'lab.ai.header': 'مساعد Visora الذكي · محاكاة حيّة',
+    'lab.ai.reset': 'إعادة ضبط',
+    'lab.ai.pick': 'اضغط على رسالة عميل لتجربة استجابة المساعد:',
+    'lab.ai.welcome': 'أهلاً بك! أنا المساعد الآلي من Visora. اختر أي سؤال أدناه لمشاهدة الرد الفوري وتنفيذ خطوات الأتمتة الخلفية مباشرة.',
+    'lab.ai.p1': 'هل يمكنني حجز استشارة يوم السبت الساعة 10:30؟',
+    'lab.ai.p2': 'نحتاج موقعاً إلكترونياً وإعلانات ومونتاج فيديو معاً.',
+    'lab.ai.p3': 'هل يستطيع المساعد الرد بالعربية والإنجليزية والفرنسية؟',
+    'lab.ai.r1': 'موعد السبت الساعة 10:30 متاح بالفعل. قمت بحجز الموعد وإرسال دعوة التقويم — هل تود مشاركة رابط موقعك الحالي قبل الاجتماع؟',
+    'lab.ai.r2': 'نعم، يدير فريقنا تطوير الموقع والحملات الإعلانية ومونتاج الفيديو ضمن خطة واحدة متماسكة. مدة الإطلاق عادةً من 3 إلى 5 أسابيع مع معاينات أسبوعية.',
+    'lab.ai.r3': 'بكل تأكيد! يتعرّف المساعد الذكي تلقائياً على لغة الزائر ويرد بطلاقة بالعربية والإنجليزية والفرنسية مع دعم كامل لاتجاه RTL ومزامنة فورية مع نظام CRM.',
+    'lab.ai.traceHead': 'سجل الأتمتة الخلفية المباشر',
+    'lab.ai.idle': 'جاهز للتنفيذ',
+    'lab.ai.running': 'جارٍ التنفيذ...',
+    'lab.ai.complete': 'اكتمل التدفق',
+    'lab.ai.s1t': 'تحليل النية واللغة تلقائياً',
+    'lab.ai.s1d': 'يحدد نوع الطلب والأولوية ولغة العميل في أقل من 200 مللي ثانية.',
+    'lab.ai.s2t': 'مزامنة ملف العميل مع CRM',
+    'lab.ai.s2d': 'ينشئ سجلاً منظماً يتضمن الوسوم وملخص المحادثة.',
+    'lab.ai.s3t': 'تنفيذ الإجراء المطلوب',
+    'lab.ai.s3d': 'يتحقق من المواعيد المتاحة أو يرفق نطاق الخدمات المناسب.',
+    'lab.ai.s4t': 'إرسال تنبيه فوري للفريق',
+    'lab.ai.s4d': 'يرسل ملخصاً واضحاً إلى البريد الإلكتروني أو Slack أو واتساب.',
+    'lab.ai.d1_book': 'النية: حجز موعد · السبت 10:30 · اللغة: العربية',
+    'lab.ai.d2_book': 'تم إنشاء ملف العميل #VS-482 في CRM · المرحلة: استشارة',
+    'lab.ai.d3_book': 'التقويم: تم تأكيد 10:30 وإرسال الدعوة تلقائياً',
+    'lab.ai.d4_book': 'تم إرسال تنبيه فوري للفريق عبر البريد وواتساب',
+    'lab.ai.d1_bundle': 'النية: باقة متكاملة · موقع + إعلانات + فيديو',
+    'lab.ai.d2_bundle': 'تم وسم العميل #VS-483: منظومة نمو شاملة',
+    'lab.ai.d3_bundle': 'تم إرفاق خطة تنفيذ 3–5 أسابيع ورابط حجز مكالمة',
+    'lab.ai.d4_bundle': 'تم التوجيه مباشرة لقادة الهندسة والإعلانات',
+    'lab.ai.d1_lang': 'النية: دعم متعدد اللغات · AR / EN / FR',
+    'lab.ai.d2_lang': 'تم تحديث ملف #VS-484 · التفضيل: متعدد اللغات + RTL',
+    'lab.ai.d3_lang': 'تم تفعيل قاعدة المعرفة المحلية ونبرة العلامة',
+    'lab.ai.d4_lang': 'تم حفظ الملخص بالكامل دون أي تدخل يدوي',
+    'lab.ai.cta': 'أتمِت استقطاب عملائك',
+    'lab.sim.pick': 'فعّل العناصر التي تريدها ضمن منظومتك',
+    'lab.sim.l1t': 'موقع عالي التحويل',
+    'lab.sim.l1d': 'صفحات سريعة وتتبع دقيق',
+    'lab.sim.l2t': 'إعلانات متعددة القنوات',
+    'lab.sim.l2d': 'Google وMeta وTikTok وLinkedIn',
+    'lab.sim.l3t': 'مساعد ذكي 24/7',
+    'lab.sim.l3d': 'ردود فورية وحجوزات ومزامنة CRM',
+    'lab.sim.l4t': 'فيديو قصير وتواصل اجتماعي',
+    'lab.sim.l4d': 'ريلز وإعلانات وخطة نشر',
+    'lab.sim.l5t': 'تقييمات جوجل الآلية',
+    'lab.sim.l5d': 'دعوات بعد الخدمة وتحسين البحث المحلي',
+    'lab.sim.outHead': 'تشخيص تغطية المنظومة',
+    'lab.sim.activeSuffix': 'مفعّلة',
+    'lab.sim.b1': 'الوصول والزيارات المستهدفة',
+    'lab.sim.b2': 'تحويل الزوار إلى عملاء محتملين',
+    'lab.sim.b3': 'الثقة والسمعة المحلية',
+    'lab.sim.b4': 'القياس وتماسك المنظومة',
+    'lab.sim.lvlStrong': 'قوي جداً',
+    'lab.sim.lvlSolid': 'متين',
+    'lab.sim.lvlFocused': 'مركّز',
+    'lab.sim.lvlIdle': 'غير مفعّل',
+    'lab.sim.lvlInstant': 'فوري 24/7',
+    'lab.sim.lvlStandard': 'نموذج فقط',
+    'lab.sim.lvlCompound': 'متنامٍ',
+    'lab.sim.lvlEndToEnd': 'شامل بالكامل',
+    'lab.sim.lvlModular': 'مرن',
+    'lab.sim.summaryFull': 'تغطية كاملة لمسار العميل: الإعلانات والريلز تجلب الزيارات، الموقع والمساعد الذكي يحولانها على مدار الساعة، والتقييمات الآلية تضاعف الثقة.',
+    'lab.sim.summaryGrowth': 'منظومة متوازنة تجمع بين بنية التحويل القوية والاستحواذ النشط تحت إشراف فريق واحد.',
+    'lab.sim.summaryFocus': 'نطاق مركّز ومحدد — مثالي لمعالجة أولويتك الأهم أولاً قبل التوسع لبقية القنوات.',
+    'lab.sim.summaryEmpty': 'فعّل عنصراً أو أكثر على اليمين لمعاينة كيف تتكامل العناصر في منظومتك.',
+    'lab.sim.cta': 'اطلب هذه المنظومة المخصصة',
     'tag.website': 'موقع إلكتروني',
     'tag.webapp': 'تطبيق ويب',
     'tag.automation': 'أتمتة',
@@ -563,13 +868,14 @@ const TRANSLATIONS = {
     'form.messagePh': 'شاركنا أهدافك أو الجدول الزمني أو رابط موقعك الحالي...',
     'form.submit': 'تجهيز رسالة المشروع',
     'form.status': 'يفتح تطبيق البريد الإلكتروني لديك والرسالة جاهزة للإرسال.',
+    'form.prefilled': 'تم تحديد الخدمات تلقائياً أعلاه — أضف نبذة قصيرة عن مشروعك.',
     'form.sent': 'من المفترض أن تطبيق البريد مفتوح الآن وجاهز للإرسال. إذا لم يُفتح، راسلنا على hello@visora.agency.',
     'form.subjectPrefix': 'استفسار مشروع من',
     'form.servicesPrefix': 'الخدمات',
     'footer.desc': 'حلول تقنية ومنتجات رقمية ونمو قابل للقياس بإشراف فريق واحد متكامل.',
     'footer.navAria': 'أقسام الموقع',
     'footer.navHead': 'التنقل',
-    'footer.work': 'أعمال مختارة',
+    'footer.work': 'الحلول',
     'footer.studio': 'الاستوديو',
     'footer.contactHead': 'تواصل مباشر',
     'footer.reply': 'الرد خلال يوم عمل واحد',
@@ -702,43 +1008,527 @@ $$('.card').forEach((card) => card.addEventListener('pointermove', (e) => {
   card.style.setProperty('--y', `${e.clientY - box.top}px`);
 }));
 
-// Projects slider: native scroll-snap synced with pagination controls
-const slider = $('.slider');
-const slides = $$('.slide');
-let current = 1;
-const goTo = (i, behavior) => {
-  const s = slides[Math.max(0, Math.min(i, slides.length - 1))];
-  slider.scrollTo({ left: s.offsetLeft - (slider.clientWidth - s.offsetWidth) / 2, behavior });
-};
-const glide = (i) => goTo(i, calm.matches ? 'instant' : 'smooth');
+// Accessible Tabs (Capability Lab)
+$$('[data-tabs]').forEach((shell) => {
+  const tablist = shell.querySelector('[role="tablist"]');
+  const tabs = [...shell.querySelectorAll('[role="tab"]')];
+  const panels = [...shell.querySelectorAll('[role="tabpanel"]')];
 
-const dotsWrap = $('.dots');
-const dots = slides.map((slide, i) => {
-  const dot = document.createElement('button');
-  dot.type = 'button';
-  dot.setAttribute('aria-label', slide.querySelector('h3').textContent);
-  dot.addEventListener('click', () => glide(i));
-  slide.addEventListener('click', () => {
-    if (i !== current) glide(i);
+  const activate = (nextTab, focusTab = false) => {
+    const key = nextTab.dataset.tab;
+    tabs.forEach((tab) => {
+      const selected = tab === nextTab;
+      tab.setAttribute('aria-selected', String(selected));
+      tab.tabIndex = selected ? 0 : -1;
+    });
+    panels.forEach((panel) => {
+      const match = panel.dataset.panel === key;
+      panel.hidden = match ? false : 'until-found';
+    });
+    nextTab.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    if (focusTab) nextTab.focus();
+  };
+
+  tabs.forEach((tab, idx) => {
+    tab.addEventListener('click', () => activate(tab));
+    tab.addEventListener('keydown', (e) => {
+      const isRtl = document.documentElement.dir === 'rtl';
+      const nextKey = isRtl ? 'ArrowLeft' : 'ArrowRight';
+      const prevKey = isRtl ? 'ArrowRight' : 'ArrowLeft';
+      let targetIdx = null;
+      if (e.key === nextKey) targetIdx = (idx + 1) % tabs.length;
+      else if (e.key === prevKey) targetIdx = (idx - 1 + tabs.length) % tabs.length;
+      else if (e.key === 'Home') targetIdx = 0;
+      else if (e.key === 'End') targetIdx = tabs.length - 1;
+      if (targetIdx === null) return;
+      e.preventDefault();
+      activate(tabs[targetIdx], true);
+    });
   });
-  dotsWrap.append(dot);
-  return dot;
-});
 
-const centred = new IntersectionObserver((entries) => {
-  for (const { target, isIntersecting } of entries) {
-    const i = slides.indexOf(target);
-    target.classList.toggle('active', isIntersecting);
-    setCurrent(dots[i], isIntersecting);
-    if (isIntersecting) current = i;
+  panels.forEach((panel) => {
+    panel.addEventListener('beforematch', () => {
+      const owner = tabs.find((tab) => tab.dataset.tab === panel.dataset.panel);
+      if (owner) activate(owner);
+    });
+  });
+
+  if (tablist && !CSS.supports('animation-timeline', 'scroll()') && tabs.length > 1) {
+    const [first, last] = [tabs[0], tabs[tabs.length - 1]];
+    const edgeObserver = new IntersectionObserver((entries) => {
+      for (const { target, intersectionRatio } of entries) {
+        tablist.style.setProperty(target === first ? '--fade-start' : '--fade-end', intersectionRatio < 1 ? '2.5rem' : '0px');
+      }
+    }, { root: tablist, threshold: 1, rootMargin: '1px' });
+    edgeObserver.observe(first);
+    edgeObserver.observe(last);
   }
-}, { root: slider, rootMargin: '0px -50%' });
-goTo(current, 'instant');
-slides.forEach((s) => centred.observe(s));
-
-$$('.arrows button').forEach((b) => {
-  b.addEventListener('click', () => glide((current + Number(b.dataset.dir) + slides.length) % slides.length));
 });
+
+// Lab 1: Enhanced Website & Speed Benchmark Sandbox
+const WEB_PROFILES = {
+  visora: {
+    scores: { perf: 99, seo: 100, a11y: 100, bp: 100 },
+    lcp: '0.62s',
+    cls: '0.00',
+    inp: '12ms',
+    weight: '310 KB',
+    targetSec: 0.62,
+  },
+  legacy: {
+    scores: { perf: 48, seo: 68, a11y: 71, bp: 64 },
+    lcp: '4.82s',
+    cls: '0.34',
+    inp: '340ms',
+    weight: '4.9 MB',
+    targetSec: 4.82,
+  },
+};
+
+let activeWebMode = 'visora';
+let activeWebDevice = 'desktop';
+let activeBookingSlot = '10:30';
+let webTimers = [];
+let webRaf = null;
+const gaugeRafs = new Map();
+const gaugeCurrent = { perf: 99, seo: 100, a11y: 100, bp: 100 };
+
+const clearWebAnim = () => {
+  webTimers.forEach((id) => clearTimeout(id));
+  webTimers = [];
+  if (webRaf) {
+    cancelAnimationFrame(webRaf);
+    webRaf = null;
+  }
+  gaugeRafs.forEach((id) => cancelAnimationFrame(id));
+  gaugeRafs.clear();
+};
+
+const scoreTier = (n) => (n >= 90 ? 'good' : n >= 50 ? 'warn' : 'poor');
+
+const resetGaugesToZero = () => {
+  Object.keys(gaugeCurrent).forEach((key) => {
+    const prev = gaugeRafs.get(key);
+    if (prev) cancelAnimationFrame(prev);
+    gaugeRafs.delete(key);
+    const gauge = $(`[data-gauge="${key}"]`);
+    const valEl = $(`[data-gauge-val="${key}"]`);
+    gaugeCurrent[key] = 0;
+    if (gauge) {
+      gauge.style.setProperty('--score', '0');
+      gauge.dataset.tier = activeWebMode === 'visora' ? 'good' : 'warn';
+    }
+    if (valEl) valEl.textContent = '0';
+  });
+};
+
+const applyGauges = (targetScores, animate = false) => {
+  Object.entries(targetScores).forEach(([key, endVal]) => {
+    const prev = gaugeRafs.get(key);
+    if (prev) cancelAnimationFrame(prev);
+    gaugeRafs.delete(key);
+    const gauge = $(`[data-gauge="${key}"]`);
+    const valEl = $(`[data-gauge-val="${key}"]`);
+    if (!gauge || !valEl) return;
+    gauge.style.setProperty('--score', String(endVal));
+    gauge.dataset.tier = scoreTier(endVal);
+    if (!animate || calm.matches) {
+      gaugeCurrent[key] = endVal;
+      valEl.textContent = String(endVal);
+      return;
+    }
+    const startVal = gaugeCurrent[key] ?? 0;
+    const startTime = performance.now();
+    const duration = 640;
+    const step = (now) => {
+      const p = Math.min((now - startTime) / duration, 1);
+      const eased = 1 - (1 - p) ** 3;
+      const cur = Math.round(startVal + (endVal - startVal) * eased);
+      gaugeCurrent[key] = cur;
+      valEl.textContent = String(cur);
+      if (p < 1) gaugeRafs.set(key, requestAnimationFrame(step));
+      else gaugeRafs.delete(key);
+    };
+    gaugeRafs.set(key, requestAnimationFrame(step));
+  });
+};
+
+const renderSlotStatus = () => {
+  $$('[data-slot]').forEach((btn) => {
+    btn.setAttribute('aria-pressed', String(btn.dataset.slot === activeBookingSlot));
+  });
+  const el = $('[data-slot-status]');
+  if (el) el.textContent = `${activeBookingSlot} · ${t('lab.web.slotResp')}`;
+};
+
+const renderWebStatic = () => {
+  const grid = $('.lab-web-grid');
+  if (!grid) return;
+  const isVisora = activeWebMode === 'visora';
+  const profile = WEB_PROFILES[activeWebMode];
+
+  grid.dataset.mode = activeWebMode;
+  grid.dataset.device = activeWebDevice;
+  $$('[data-web-mode]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.webMode === activeWebMode)));
+  $$('[data-web-device]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.webDevice === activeWebDevice)));
+
+  const loader = $('[data-web-loader]');
+  const legacyView = grid.querySelector('.mock-legacy');
+  const visoraView = grid.querySelector('.mock-visora');
+  if (loader) loader.hidden = true;
+  if (legacyView) legacyView.hidden = isVisora;
+  if (visoraView) visoraView.hidden = !isVisora;
+
+  $('[data-legacy-banner]')?.setAttribute('data-collapsed', 'false');
+  $('[data-legacy-popup]')?.setAttribute('data-visible', 'true');
+  $('[data-legacy-cookie]')?.setAttribute('data-visible', 'true');
+
+  $('[data-web-progress]')?.style.setProperty('--prog', '1');
+  const timerEl = $('[data-web-timer]');
+  if (timerEl) timerEl.textContent = profile.lcp;
+  const reqEl = $('[data-web-req]');
+  if (reqEl) reqEl.textContent = t(isVisora ? 'lab.web.reqVisora' : 'lab.web.reqLegacy');
+  const clsEl = $('[data-web-cls]');
+  if (clsEl) clsEl.textContent = t(isVisora ? 'lab.web.clsVisora' : 'lab.web.clsLegacy');
+  const verdictEl = $('[data-web-verdict]');
+  if (verdictEl) verdictEl.textContent = t(isVisora ? 'lab.web.verdictPass' : 'lab.web.verdictFail');
+
+  $('[data-cwv="lcp"]').textContent = profile.lcp;
+  $('[data-cwv="cls"]').textContent = profile.cls;
+  $('[data-cwv="inp"]').textContent = profile.inp;
+  $('[data-cwv="weight"]').textContent = profile.weight;
+
+  const prefix = isVisora ? 'vDiff' : 'lDiff';
+  for (let i = 1; i <= 3; i += 1) {
+    const li = $(`[data-web-diff="${i}"]`);
+    if (li) li.textContent = t(`lab.web.${prefix}${i}`);
+  }
+
+  applyGauges(profile.scores, false);
+  renderSlotStatus();
+};
+
+const runWebSimulation = () => {
+  const grid = $('.lab-web-grid');
+  if (!grid) return;
+  clearWebAnim();
+  if (calm.matches) {
+    renderWebStatic();
+    return;
+  }
+
+  const isVisora = activeWebMode === 'visora';
+  const profile = WEB_PROFILES[activeWebMode];
+  const loader = $('[data-web-loader]');
+  const loadMsg = $('[data-web-load-msg]');
+  const legacyView = grid.querySelector('.mock-legacy');
+  const visoraView = grid.querySelector('.mock-visora');
+  const progressBar = $('[data-web-progress]');
+  const timerEl = $('[data-web-timer]');
+  const reqEl = $('[data-web-req]');
+  const clsEl = $('[data-web-cls]');
+  const verdictEl = $('[data-web-verdict]');
+
+  grid.dataset.mode = activeWebMode;
+  $$('[data-web-mode]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.webMode === activeWebMode)));
+  if (legacyView) legacyView.hidden = isVisora;
+  if (visoraView) visoraView.hidden = !isVisora;
+
+  const prefix = isVisora ? 'vDiff' : 'lDiff';
+  for (let i = 1; i <= 3; i += 1) {
+    const li = $(`[data-web-diff="${i}"]`);
+    if (li) li.textContent = t(`lab.web.${prefix}${i}`);
+  }
+
+  const simDuration = isVisora ? 560 : 2100;
+  const start = performance.now();
+
+  if (verdictEl) verdictEl.textContent = t('lab.web.verdictRun');
+  progressBar?.style.setProperty('--prog', '0.06');
+
+  const tickTimer = (now) => {
+    const p = Math.min((now - start) / simDuration, 1);
+    const eased = isVisora ? 1 - (1 - p) ** 2 : p;
+    if (timerEl) timerEl.textContent = `${(profile.targetSec * eased).toFixed(2)}s`;
+    progressBar?.style.setProperty('--prog', String(Math.max(0.06, eased)));
+    if (p < 1) {
+      webRaf = requestAnimationFrame(tickTimer);
+    } else {
+      webRaf = null;
+      if (timerEl) timerEl.textContent = profile.lcp;
+      if (verdictEl) verdictEl.textContent = t(isVisora ? 'lab.web.verdictPass' : 'lab.web.verdictFail');
+    }
+  };
+  webRaf = requestAnimationFrame(tickTimer);
+
+  if (isVisora) {
+    if (loader) loader.hidden = true;
+    if (reqEl) reqEl.textContent = t('lab.web.reqVisora');
+    if (clsEl) clsEl.textContent = t('lab.web.clsVisora');
+    $('[data-cwv="lcp"]').textContent = profile.lcp;
+    $('[data-cwv="cls"]').textContent = profile.cls;
+    $('[data-cwv="inp"]').textContent = profile.inp;
+    $('[data-cwv="weight"]').textContent = profile.weight;
+    resetGaugesToZero();
+    webTimers.push(setTimeout(() => applyGauges(profile.scores, true), 45));
+    renderSlotStatus();
+    return;
+  }
+
+  // Legacy sluggish load progression: blocking scripts -> layout shift -> popup & cookie bar
+  resetGaugesToZero();
+  const banner = $('[data-legacy-banner]');
+  const popup = $('[data-legacy-popup]');
+  const cookie = $('[data-legacy-cookie]');
+  banner?.setAttribute('data-collapsed', 'true');
+  popup?.setAttribute('data-visible', 'false');
+  cookie?.setAttribute('data-visible', 'false');
+
+  if (loadMsg) loadMsg.textContent = t('lab.web.loadingLegacy');
+  if (loader) loader.hidden = false;
+  if (reqEl) reqEl.textContent = t('lab.web.reqLoading');
+  if (clsEl) clsEl.textContent = 'CLS 0.00';
+
+  webTimers.push(
+    setTimeout(() => {
+      if (loader) loader.hidden = true;
+    }, 620),
+    setTimeout(() => {
+      banner?.setAttribute('data-collapsed', 'false');
+      if (clsEl) clsEl.textContent = t('lab.web.clsLegacy');
+    }, 1220),
+    setTimeout(() => {
+      popup?.setAttribute('data-visible', 'true');
+      cookie?.setAttribute('data-visible', 'true');
+      if (reqEl) reqEl.textContent = t('lab.web.reqLegacy');
+      $('[data-cwv="lcp"]').textContent = profile.lcp;
+      $('[data-cwv="cls"]').textContent = profile.cls;
+      $('[data-cwv="inp"]').textContent = profile.inp;
+      $('[data-cwv="weight"]').textContent = profile.weight;
+      applyGauges(profile.scores, true);
+    }, 1780),
+  );
+};
+
+$$('[data-web-mode]').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    activeWebMode = btn.dataset.webMode;
+    runWebSimulation();
+  });
+});
+
+$$('[data-web-device]').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    activeWebDevice = btn.dataset.webDevice;
+    const grid = $('.lab-web-grid');
+    if (grid) grid.dataset.device = activeWebDevice;
+    $$('[data-web-device]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.webDevice === activeWebDevice)));
+  });
+});
+
+$('[data-web-replay]')?.addEventListener('click', runWebSimulation);
+
+$$('[data-slot]').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    activeBookingSlot = btn.dataset.slot;
+    renderSlotStatus();
+  });
+});
+
+$('[data-popup-close]')?.addEventListener('click', () => {
+  $('[data-legacy-popup]')?.setAttribute('data-visible', 'false');
+});
+
+// Lab 2: Live Interactive AI Agent + Backend Trace
+const aiLog = $('[data-ai-log]');
+const aiState = $('[data-ai-state]');
+const aiSteps = $$('[data-ai-steps] li');
+const aiPromptBtns = $$('[data-ai-prompt]');
+let aiHistory = [];
+let aiLastPrompt = null;
+let aiBusy = false;
+let aiTimers = [];
+
+const clearAiTimers = () => {
+  aiTimers.forEach((id) => clearTimeout(id));
+  aiTimers = [];
+};
+
+const renderAiChat = () => {
+  if (!aiLog) return;
+  aiLog.replaceChildren();
+  aiHistory.forEach(({ role, key }) => {
+    const p = document.createElement('p');
+    p.className = `chat-msg ${role}`;
+    p.textContent = t(key);
+    aiLog.append(p);
+  });
+  aiLog.scrollTop = aiLog.scrollHeight;
+};
+
+const resetAiTrace = () => {
+  if (aiState) {
+    aiState.textContent = t('lab.ai.idle');
+    aiState.removeAttribute('data-active');
+  }
+  aiSteps.forEach((li, i) => {
+    li.removeAttribute('data-state');
+    const detail = li.querySelector(`[data-step-detail="${i}"]`);
+    const ms = li.querySelector(`[data-step-ms="${i}"]`);
+    if (detail) detail.textContent = t(`lab.ai.s${i + 1}d`);
+    if (ms) ms.textContent = '—';
+  });
+};
+
+const renderAiTraceDone = (promptKey) => {
+  const latencies = ['118ms', '204ms', '296ms', '380ms'];
+  if (aiState) {
+    aiState.textContent = t('lab.ai.complete');
+    aiState.setAttribute('data-active', 'true');
+  }
+  aiSteps.forEach((li, i) => {
+    li.dataset.state = 'done';
+    const detail = li.querySelector(`[data-step-detail="${i}"]`);
+    const ms = li.querySelector(`[data-step-ms="${i}"]`);
+    if (detail) detail.textContent = t(`lab.ai.d${i + 1}_${promptKey}`);
+    if (ms) ms.textContent = latencies[i];
+  });
+};
+
+const initAiLab = () => {
+  clearAiTimers();
+  aiBusy = false;
+  aiLastPrompt = null;
+  aiHistory = [{ role: 'bot', key: 'lab.ai.welcome' }];
+  aiPromptBtns.forEach((b) => b.removeAttribute('aria-disabled'));
+  renderAiChat();
+  resetAiTrace();
+};
+
+const runAiPrompt = (promptKey) => {
+  if (aiBusy || !aiLog) return;
+  const promptMap = { book: ['lab.ai.p1', 'lab.ai.r1'], bundle: ['lab.ai.p2', 'lab.ai.r2'], lang: ['lab.ai.p3', 'lab.ai.r3'] };
+  const pair = promptMap[promptKey];
+  if (!pair) return;
+
+  clearAiTimers();
+  aiBusy = true;
+  aiLastPrompt = promptKey;
+  aiPromptBtns.forEach((b) => b.setAttribute('aria-disabled', 'true'));
+
+  aiHistory.push({ role: 'user', key: pair[0] });
+  renderAiChat();
+
+  if (calm.matches) {
+    aiHistory.push({ role: 'bot', key: pair[1] });
+    renderAiChat();
+    renderAiTraceDone(promptKey);
+    aiBusy = false;
+    aiPromptBtns.forEach((b) => b.removeAttribute('aria-disabled'));
+    return;
+  }
+
+  const typing = document.createElement('div');
+  typing.className = 'chat-msg bot chat-typing';
+  typing.setAttribute('aria-hidden', 'true');
+  typing.innerHTML = '<i></i><i></i><i></i>';
+  aiLog.append(typing);
+  aiLog.scrollTop = aiLog.scrollHeight;
+
+  resetAiTrace();
+  if (aiState) aiState.textContent = t('lab.ai.running');
+
+  const latencies = ['118ms', '204ms', '296ms', '380ms'];
+  aiSteps.forEach((li, i) => {
+    const startId = setTimeout(() => {
+      li.dataset.state = 'running';
+    }, i * 190);
+    const doneId = setTimeout(() => {
+      li.dataset.state = 'done';
+      const detail = li.querySelector(`[data-step-detail="${i}"]`);
+      const ms = li.querySelector(`[data-step-ms="${i}"]`);
+      if (detail) detail.textContent = t(`lab.ai.d${i + 1}_${promptKey}`);
+      if (ms) ms.textContent = latencies[i];
+    }, i * 190 + 160);
+    aiTimers.push(startId, doneId);
+  });
+
+  const finishId = setTimeout(() => {
+    typing.remove();
+    aiHistory.push({ role: 'bot', key: pair[1] });
+    renderAiChat();
+    if (aiState) {
+      aiState.textContent = t('lab.ai.complete');
+      aiState.setAttribute('data-active', 'true');
+    }
+    aiBusy = false;
+    aiPromptBtns.forEach((b) => b.removeAttribute('aria-disabled'));
+  }, 840);
+  aiTimers.push(finishId);
+};
+
+aiPromptBtns.forEach((btn) => {
+  btn.addEventListener('click', () => runAiPrompt(btn.dataset.aiPrompt));
+});
+$('[data-ai-reset]')?.addEventListener('click', initAiLab);
+
+// Lab 3: Connected Growth Stack Simulator
+const simLevers = $$('[data-sim-lever]');
+const renderGrowthSim = () => {
+  if (!simLevers.length) return;
+  const active = new Set(simLevers.filter((c) => c.checked).map((c) => c.dataset.simLever));
+  const count = active.size;
+
+  const countEl = $('[data-sim-count]');
+  if (countEl) countEl.textContent = `${count} / 5 ${t('lab.sim.activeSuffix')}`;
+
+  const reachPct = (active.has('ads') ? 54 : 0) + (active.has('video') ? 32 : 0) + (active.has('web') ? 8 : 0);
+  const capturePct = (active.has('web') ? 46 : 0) + (active.has('ai') ? 44 : 0) + (active.has('ads') ? 6 : 0);
+  const trustPct = (active.has('reviews') ? 52 : 0) + (active.has('video') ? 26 : 0) + (active.has('web') ? 14 : 0);
+  const cohesionPct = count === 0 ? 0 : Math.min(98, 22 + count * 15);
+
+  const setBar = (name, pct, labelKey) => {
+    $(`[data-sim-bar="${name}"]`)?.style.setProperty('--pct', `${pct}%`);
+    const vEl = $(`[data-sim-v="${name}"]`);
+    if (vEl) vEl.textContent = t(labelKey);
+  };
+
+  setBar('reach', reachPct, reachPct >= 80 ? 'lab.sim.lvlStrong' : reachPct >= 30 ? 'lab.sim.lvlSolid' : reachPct > 0 ? 'lab.sim.lvlFocused' : 'lab.sim.lvlIdle');
+  setBar('capture', capturePct, active.has('ai') ? 'lab.sim.lvlInstant' : active.has('web') ? 'lab.sim.lvlStandard' : 'lab.sim.lvlIdle');
+  setBar('trust', trustPct, trustPct >= 75 ? 'lab.sim.lvlCompound' : trustPct >= 35 ? 'lab.sim.lvlSolid' : trustPct > 0 ? 'lab.sim.lvlFocused' : 'lab.sim.lvlIdle');
+  setBar('cohesion', cohesionPct, count >= 4 ? 'lab.sim.lvlEndToEnd' : count >= 1 ? 'lab.sim.lvlModular' : 'lab.sim.lvlIdle');
+
+  const summaryEl = $('[data-sim-summary]');
+  if (summaryEl) {
+    const key = count >= 5 ? 'lab.sim.summaryFull' : count >= 3 ? 'lab.sim.summaryGrowth' : count >= 1 ? 'lab.sim.summaryFocus' : 'lab.sim.summaryEmpty';
+    summaryEl.textContent = t(key);
+  }
+
+  const cta = $('[data-sim-cta]');
+  if (cta) {
+    const mapped = [];
+    if (active.has('web')) mapped.push('Website');
+    if (active.has('ads')) mapped.push('Ads');
+    if (active.has('ai')) mapped.push('Automation & chatbot');
+    if (active.has('video')) mapped.push('Video editing', 'Social media');
+    if (active.has('reviews')) mapped.push('Google reviews');
+    cta.dataset.services = mapped.join(',');
+  }
+};
+simLevers.forEach((input) => input.addEventListener('change', renderGrowthSim));
+
+const refreshInteractiveWidgets = () => {
+  clearWebAnim();
+  renderWebStatic();
+  if (!aiHistory.length) {
+    initAiLab();
+  } else {
+    renderAiChat();
+    if (aiLastPrompt && !aiBusy) renderAiTraceDone(aiLastPrompt);
+    else if (!aiBusy) resetAiTrace();
+  }
+  renderGrowthSim();
+};
 
 // Internationalization (EN / FR / AR + RTL)
 const descMeta = $('meta[name="description"]');
@@ -781,6 +1571,7 @@ const applyLanguage = (lang, persist = true) => {
 
   menuBtn.setAttribute('aria-label', nav.classList.contains('open') ? t('nav.menuClose') : t('nav.menuOpen'));
   langButtons.forEach((btn) => btn.setAttribute('aria-pressed', String(btn.dataset.lang === lang)));
+  refreshInteractiveWidgets();
 
   if (persist) {
     try {
@@ -809,10 +1600,33 @@ const detectInitialLang = () => {
 applyLanguage(detectInitialLang(), false);
 playOnView();
 
-// Contact pre-selection and mailto submission
+// Contact pre-selection (single or multi-service) and mailto submission
+const pillsWrap = $('.service-pills');
+const flashServicePills = () => {
+  if (!pillsWrap) return;
+  pillsWrap.classList.remove('synced');
+  void pillsWrap.offsetWidth;
+  pillsWrap.classList.add('synced');
+  setTimeout(() => pillsWrap.classList.remove('synced'), 1400);
+};
+
 $$('[data-service]').forEach((link) => link.addEventListener('click', () => {
   const box = $(`input[name="service"][value="${CSS.escape(link.dataset.service)}"]`);
-  if (box) box.checked = true;
+  if (box) {
+    box.checked = true;
+    flashServicePills();
+  }
+}));
+
+$$('[data-services]').forEach((link) => link.addEventListener('click', () => {
+  const list = (link.dataset.services || '').split(',').map((s) => s.trim()).filter(Boolean);
+  if (!list.length) return;
+  $$('input[name="service"]').forEach((box) => {
+    box.checked = list.includes(box.value);
+  });
+  flashServicePills();
+  const statusEl = $('.status');
+  if (statusEl) statusEl.textContent = t('form.prefilled');
 }));
 
 const form = $('form');

@@ -77,6 +77,23 @@ setTimeout(() => document.documentElement.classList.remove('loading'), 5000);
   <symbol id="linkedin" viewBox="0 0 24 24">
     <path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455zM5.337 7.433a2.064 2.064 0 1 1 0-4.128 2.064 2.064 0 0 1 0 4.128zm1.782 13.019H3.555V9h3.564z"/>
   </symbol>
+  <symbol id="ic-bolt" viewBox="0 0 24 24">
+    <path d="M13 2.5 5.5 13h6l-1 8.5L18.5 11h-6z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="ic-desktop" viewBox="0 0 24 24">
+    <rect x="3" y="4.5" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.75"/>
+    <path d="M8.5 20h7M12 16.5V20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="ic-mobile" viewBox="0 0 24 24">
+    <rect x="6.5" y="2.5" width="11" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.75"/>
+    <path d="M10.5 18h3" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="ic-reset" viewBox="0 0 24 24">
+    <path d="M4.5 12a7.5 7.5 0 1 1 2.2 5.3M4.5 7.5V12H9" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="ic-check" viewBox="0 0 24 24">
+    <path d="m5.5 12.5 4.2 4.2L18.5 8" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
 </svg>
 
 <div class="loader" aria-hidden="true">
@@ -98,7 +115,7 @@ setTimeout(() => document.documentElement.classList.remove('loading'), 5000);
     </a>
     <nav id="menu" aria-label="Primary" data-i18n-aria="nav.aria">
       <a href="#services" data-i18n="nav.services">Services</a>
-      <a href="#work" data-i18n="nav.work">Work</a>
+      <a href="#work" data-i18n="nav.work">Solutions</a>
       <a href="#studio" data-i18n="nav.studio">Studio</a>
       <a href="#process" data-i18n="nav.process">Process</a>
       <a href="#faq" data-i18n="nav.faq">FAQ</a>
@@ -129,7 +146,7 @@ setTimeout(() => document.documentElement.classList.remove('loading'), 5000);
           <p class="lead" data-i18n="hero.lead">Websites, AI automations, paid acquisition, Google reviews, video production, and social media — engineered and managed by one accountable team.</p>
           <div class="actions">
             <a class="btn" href="#contact"><span data-i18n="hero.cta">Start a project</span> <svg class="dir-arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
-            <a class="ghost" href="#work"><span><svg aria-hidden="true"><use href="#arrow"/></svg></span><span data-i18n="hero.secondary">Explore our work</span></a>
+            <a class="ghost" href="#work"><span><svg aria-hidden="true"><use href="#arrow"/></svg></span><span data-i18n="hero.secondary">Explore what we build</span></a>
           </div>
         </div>
 
@@ -399,65 +416,381 @@ setTimeout(() => document.documentElement.classList.remove('loading'), 5000);
     </div>
   </section>
 
-  <section class="section work" id="work">
-    <div class="wrap head">
-      <div>
-        <p class="tag" data-reveal><b>02</b><span data-i18n="work.tag">Selected Work</span></p>
-        <h2 data-reveal data-i18n="work.title">Projects designed for clarity and impact</h2>
+  <section class="section lab-section" id="work">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="tag" data-reveal><b>02</b><span data-i18n="lab.tag">Capability Lab</span></p>
+          <h2 data-reveal data-i18n="lab.title">Test what we engineer, right here</h2>
+        </div>
+        <p data-reveal data-i18n="lab.intro">Instead of static case studies, interact with three working slices of the websites, AI agents, and growth systems we build.</p>
       </div>
-      <div class="arrows" data-reveal>
-        <button type="button" aria-label="Previous project" data-i18n-aria="work.prev" data-dir="-1"><svg class="dir-arrow" aria-hidden="true"><use href="#arrow"/></svg></button>
-        <button type="button" aria-label="Next project" data-i18n-aria="work.next" data-dir="1"><svg class="dir-arrow" aria-hidden="true"><use href="#arrow"/></svg></button>
+
+      <div class="tabs-shell" data-tabs="lab" data-reveal>
+        <div class="tablist-wrap">
+          <div class="tablist" role="tablist" aria-label="Interactive capability demos" data-i18n-aria="lab.tablistAria">
+            <button type="button" role="tab" id="lab-tab-web" aria-selected="true" tabindex="0" data-tab="web" data-i18n="lab.tab.web">01 · Website &amp; Speed</button>
+            <button type="button" role="tab" id="lab-tab-ai" aria-selected="false" tabindex="-1" data-tab="ai" data-i18n="lab.tab.ai">02 · Live AI Agent</button>
+            <button type="button" role="tab" id="lab-tab-growth" aria-selected="false" tabindex="-1" data-tab="growth" data-i18n="lab.tab.growth">03 · Growth Stack Builder</button>
+          </div>
+        </div>
+
+        <div class="panels-stack">
+          <!-- Lab 1: Enhanced Website & Speed Benchmark Sandbox -->
+          <div role="tabpanel" aria-labelledby="lab-tab-web" data-panel="web">
+            <div class="lab-box">
+              <div class="lab-toolbar">
+                <div class="seg-control" role="group" aria-label="Website build mode" data-i18n-aria="lab.web.modeAria">
+                  <button type="button" data-web-mode="legacy" aria-pressed="false" data-i18n="lab.web.legacy">Typical Template</button>
+                  <button type="button" data-web-mode="visora" aria-pressed="true" data-i18n="lab.web.visora">Visora Build</button>
+                </div>
+
+                <div class="lab-toolbar-right">
+                  <div class="seg-control seg-device" role="group" aria-label="Preview device" data-i18n-aria="lab.web.deviceAria">
+                    <button type="button" data-web-device="desktop" aria-pressed="true">
+                      <svg aria-hidden="true"><use href="#ic-desktop"/></svg>
+                      <span data-i18n="lab.web.desktop">Desktop</span>
+                    </button>
+                    <button type="button" data-web-device="mobile" aria-pressed="false">
+                      <svg aria-hidden="true"><use href="#ic-mobile"/></svg>
+                      <span data-i18n="lab.web.mobile">Mobile</span>
+                    </button>
+                  </div>
+                  <button type="button" class="lab-replay" data-web-replay>
+                    <svg aria-hidden="true"><use href="#ic-reset"/></svg>
+                    <span data-i18n="lab.web.replay">Replay load</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="lab-web-grid" data-mode="visora" data-device="desktop" data-stage="done">
+                <div class="lab-stage">
+                  <div class="lab-browser">
+                    <div class="lab-chrome">
+                      <span class="lab-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                      <span class="lab-url">https://yourbrand.com</span>
+                      <span class="lab-speed-pill" data-web-timer>0.62s</span>
+                    </div>
+                    <div class="lab-progress" aria-hidden="true"><i data-web-progress></i></div>
+
+                    <div class="lab-viewport">
+                      <div class="lab-loading-overlay" data-web-loader hidden aria-hidden="true">
+                        <span class="lab-spinner"></span>
+                        <span class="lab-load-msg" data-web-load-msg>Loading 38 scripts &amp; theme CSS…</span>
+                      </div>
+
+                      <div class="mock-view mock-legacy" hidden>
+                        <div class="mock-legacy-banner" data-legacy-banner data-i18n="lab.web.legacyBanner">4.2 MB unoptimized banner · CLS +0.34 shift</div>
+                        <div class="mock-legacy-bar">
+                          <strong>BRAND</strong>
+                          <span class="mock-legacy-nav">Home · About · Services · Blog · News · Shop · FAQ</span>
+                        </div>
+                        <div class="mock-legacy-hero">
+                          <div class="mock-skeleton w-75"></div>
+                          <div class="mock-skeleton w-55"></div>
+                          <div class="mock-legacy-btn-row">
+                            <span class="mock-skeleton w-35"></span>
+                            <span class="mock-skeleton w-25"></span>
+                          </div>
+                          <div class="mock-legacy-popup" data-legacy-popup>
+                            <div class="mock-popup-top">
+                              <span class="mock-popup-tag" data-i18n="lab.web.popupTag">WAIT! 10% OFF</span>
+                              <button type="button" class="mock-popup-close" data-popup-close aria-label="Dismiss demo popup" data-i18n-aria="lab.web.popupClose">×</button>
+                            </div>
+                            <p data-i18n="lab.web.legacyPopup">Subscribe before you browse — blocking content</p>
+                          </div>
+                        </div>
+                        <div class="mock-legacy-cols">
+                          <div><span class="mock-skeleton w-60"></span><span class="mock-skeleton w-90"></span></div>
+                          <div><span class="mock-skeleton w-60"></span><span class="mock-skeleton w-90"></span></div>
+                          <div><span class="mock-skeleton w-60"></span><span class="mock-skeleton w-90"></span></div>
+                        </div>
+                        <div class="mock-legacy-cookie" data-legacy-cookie data-i18n="lab.web.cookieBar">Cookie banner + 6 third-party trackers still loading…</div>
+                      </div>
+
+                      <div class="mock-view mock-visora">
+                        <div class="mock-v-nav">
+                          <span class="mock-v-brand"><i></i>YourBrand</span>
+                          <span class="mock-v-links" aria-hidden="true"><i class="w-s"></i><i class="w-s"></i><i class="w-s"></i></span>
+                          <span class="mock-v-pill" data-i18n="lab.web.vPill">Book now</span>
+                        </div>
+                        <div class="mock-v-hero">
+                          <div class="mock-v-copy">
+                            <span class="mock-v-kicker" data-i18n="lab.web.vKicker">Instant clarity · 0.00 layout shift</span>
+                            <p class="mock-v-h" data-i18n="lab.web.vTitle">High-trust value above the fold, built to convert on mobile</p>
+                            <div class="mock-v-actions">
+                              <span class="mock-v-btn" data-i18n="lab.web.vCta">Start inquiry</span>
+                              <span class="mock-v-rating">★ 4.9 Google</span>
+                            </div>
+                          </div>
+                          <div class="mock-v-widget">
+                            <span class="mock-v-whead"><span class="live-dot"></span><span data-i18n="lab.web.vWidget">Instant booking</span></span>
+                            <div class="mock-v-slots" role="group" aria-label="Demo booking slots" data-i18n-aria="lab.web.slotsAria">
+                              <button type="button" data-slot="10:30" aria-pressed="true">10:30</button>
+                              <button type="button" data-slot="14:00" aria-pressed="false">14:00</button>
+                              <button type="button" data-slot="16:30" aria-pressed="false">16:30</button>
+                            </div>
+                            <span class="mock-v-slot-status" data-slot-status>10:30 · 12ms response</span>
+                          </div>
+                        </div>
+                        <div class="mock-v-strip">
+                          <span><svg aria-hidden="true"><use href="#ic-bolt"/></svg><span data-i18n="lab.web.badgeFast">0.6s LCP</span></span>
+                          <span><svg aria-hidden="true"><use href="#ic-check"/></svg><span data-i18n="lab.web.badgeSeo">Technical SEO</span></span>
+                          <span><svg aria-hidden="true"><use href="#ic-check"/></svg><span data-i18n="lab.web.badgeA11y">WCAG AA</span></span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="lab-browser-foot">
+                      <span data-web-req>9 requests · 310 KB</span>
+                      <span class="lab-cls-tag" data-web-cls>CLS 0.00 · Stable</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="lab-metrics-col" aria-live="polite">
+                  <div class="lh-head">
+                    <span class="lab-code" data-i18n="lab.web.auditHead">LIGHTHOUSE &amp; CORE WEB VITALS</span>
+                    <span class="lh-verdict" data-web-verdict data-i18n="lab.web.verdictPass">Passed · Core Web Vitals</span>
+                  </div>
+
+                  <div class="lh-gauges">
+                    <div class="lh-gauge" data-gauge="perf" data-tier="good" style="--score: 99">
+                      <svg viewBox="0 0 44 44" aria-hidden="true">
+                        <circle class="lh-track" cx="22" cy="22" r="18"/>
+                        <circle class="lh-arc" cx="22" cy="22" r="18" pathLength="100"/>
+                      </svg>
+                      <strong data-gauge-val="perf">99</strong>
+                      <span data-i18n="lab.web.gPerf">Performance</span>
+                    </div>
+                    <div class="lh-gauge" data-gauge="seo" data-tier="good" style="--score: 100">
+                      <svg viewBox="0 0 44 44" aria-hidden="true">
+                        <circle class="lh-track" cx="22" cy="22" r="18"/>
+                        <circle class="lh-arc" cx="22" cy="22" r="18" pathLength="100"/>
+                      </svg>
+                      <strong data-gauge-val="seo">100</strong>
+                      <span data-i18n="lab.web.gSeo">SEO</span>
+                    </div>
+                    <div class="lh-gauge" data-gauge="a11y" data-tier="good" style="--score: 100">
+                      <svg viewBox="0 0 44 44" aria-hidden="true">
+                        <circle class="lh-track" cx="22" cy="22" r="18"/>
+                        <circle class="lh-arc" cx="22" cy="22" r="18" pathLength="100"/>
+                      </svg>
+                      <strong data-gauge-val="a11y">100</strong>
+                      <span data-i18n="lab.web.gA11y">Accessibility</span>
+                    </div>
+                    <div class="lh-gauge" data-gauge="bp" data-tier="good" style="--score: 100">
+                      <svg viewBox="0 0 44 44" aria-hidden="true">
+                        <circle class="lh-track" cx="22" cy="22" r="18"/>
+                        <circle class="lh-arc" cx="22" cy="22" r="18" pathLength="100"/>
+                      </svg>
+                      <strong data-gauge-val="bp">100</strong>
+                      <span data-i18n="lab.web.gBp">Best Practices</span>
+                    </div>
+                  </div>
+
+                  <dl class="cwv-grid">
+                    <div>
+                      <dt data-i18n="lab.web.cwvLcp">Largest Paint (LCP)</dt>
+                      <dd data-cwv="lcp">0.62s</dd>
+                    </div>
+                    <div>
+                      <dt data-i18n="lab.web.cwvCls">Layout Shift (CLS)</dt>
+                      <dd data-cwv="cls">0.00</dd>
+                    </div>
+                    <div>
+                      <dt data-i18n="lab.web.cwvInp">Input Delay (INP)</dt>
+                      <dd data-cwv="inp">12ms</dd>
+                    </div>
+                    <div>
+                      <dt data-i18n="lab.web.cwvWeight">Page Weight</dt>
+                      <dd data-cwv="weight">310 KB</dd>
+                    </div>
+                  </dl>
+
+                  <ul class="lab-diff-list" role="list">
+                    <li data-web-diff="1" data-i18n="lab.web.vDiff1">Clean hand-crafted HTML/CSS with zero bloated page builders</li>
+                    <li data-web-diff="2" data-i18n="lab.web.vDiff2">Preloaded WebP media &amp; locked aspect ratios prevent layout shift</li>
+                    <li data-web-diff="3" data-i18n="lab.web.vDiff3">Direct mobile-first CTA path maximizes conversion on paid traffic</li>
+                  </ul>
+
+                  <a class="btn" href="#contact" data-services="Website">
+                    <span data-i18n="lab.web.cta">Upgrade your website</span>
+                    <svg class="dir-arrow" aria-hidden="true"><use href="#arrow"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Lab 2: Live Interactive AI Agent + Automation Trace -->
+          <div role="tabpanel" aria-labelledby="lab-tab-ai" data-panel="ai" hidden="until-found">
+            <div class="lab-box">
+              <div class="lab-ai-grid">
+                <div class="lab-chat">
+                  <div class="lab-chat-head">
+                    <span class="lab-chat-id"><span class="live-dot"></span><span data-i18n="lab.ai.header">Visora AI Agent · Live Simulation</span></span>
+                    <button type="button" class="lab-reset" data-ai-reset>
+                      <svg aria-hidden="true"><use href="#ic-reset"/></svg>
+                      <span data-i18n="lab.ai.reset">Reset</span>
+                    </button>
+                  </div>
+                  <div class="lab-chat-log" data-ai-log aria-live="polite" aria-relevant="additions"></div>
+                  <div class="lab-chat-prompts">
+                    <span class="lab-prompts-label" data-i18n="lab.ai.pick">Click a customer message to test the agent:</span>
+                    <div class="lab-prompt-list">
+                      <button type="button" class="lab-prompt-btn" data-ai-prompt="book" data-i18n="lab.ai.p1">Can I book a consultation Saturday at 10:30?</button>
+                      <button type="button" class="lab-prompt-btn" data-ai-prompt="bundle" data-i18n="lab.ai.p2">We need a website, ads, and video editing together.</button>
+                      <button type="button" class="lab-prompt-btn" data-ai-prompt="lang" data-i18n="lab.ai.p3">Can this bot reply in English, French, and Arabic?</button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="lab-trace">
+                  <div class="lab-trace-head">
+                    <span class="lab-code" data-i18n="lab.ai.traceHead">BACKEND AUTOMATION TRACE</span>
+                    <span class="lab-trace-state" data-ai-state data-i18n="lab.ai.idle">Standing by</span>
+                  </div>
+                  <ol class="lab-trace-steps" data-ai-steps role="list">
+                    <li data-step="0">
+                      <span class="trace-dot" aria-hidden="true"><svg><use href="#ic-check"/></svg></span>
+                      <div>
+                        <strong data-i18n="lab.ai.s1t">Intent &amp; Language Detected</strong>
+                        <p data-step-detail="0" data-i18n="lab.ai.s1d">Classifies inquiry type, urgency, and visitor language in under 200ms.</p>
+                      </div>
+                      <span class="trace-ms" data-step-ms="0">—</span>
+                    </li>
+                    <li data-step="1">
+                      <span class="trace-dot" aria-hidden="true"><svg><use href="#ic-check"/></svg></span>
+                      <div>
+                        <strong data-i18n="lab.ai.s2t">CRM Lead Profile Synced</strong>
+                        <p data-step-detail="1" data-i18n="lab.ai.s2d">Creates a structured deal record with tags and conversation context.</p>
+                      </div>
+                      <span class="trace-ms" data-step-ms="1">—</span>
+                    </li>
+                    <li data-step="2">
+                      <span class="trace-dot" aria-hidden="true"><svg><use href="#ic-check"/></svg></span>
+                      <div>
+                        <strong data-i18n="lab.ai.s3t">Workflow Action Executed</strong>
+                        <p data-step-detail="2" data-i18n="lab.ai.s3d">Checks live calendar slots or attaches the right service scope.</p>
+                      </div>
+                      <span class="trace-ms" data-step-ms="2">—</span>
+                    </li>
+                    <li data-step="3">
+                      <span class="trace-dot" aria-hidden="true"><svg><use href="#ic-check"/></svg></span>
+                      <div>
+                        <strong data-i18n="lab.ai.s4t">Instant Team Alert Sent</strong>
+                        <p data-step-detail="3" data-i18n="lab.ai.s4d">Delivers a clean summary to your email, Slack, or WhatsApp.</p>
+                      </div>
+                      <span class="trace-ms" data-step-ms="3">—</span>
+                    </li>
+                  </ol>
+                  <a class="btn" href="#contact" data-services="Automation & chatbot">
+                    <span data-i18n="lab.ai.cta">Automate your leads</span>
+                    <svg class="dir-arrow" aria-hidden="true"><use href="#arrow"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Lab 3: Connected Growth Stack Simulator -->
+          <div role="tabpanel" aria-labelledby="lab-tab-growth" data-panel="growth" hidden="until-found">
+            <div class="lab-box">
+              <div class="lab-sim-grid">
+                <div class="lab-sim-controls">
+                  <p class="lab-code" data-i18n="lab.sim.pick">Toggle the levers you want in your system</p>
+                  <div class="sim-checks" data-sim-checks>
+                    <label class="sim-choice">
+                      <input type="checkbox" value="Website" data-sim-lever="web" checked>
+                      <span class="sim-choice-box" aria-hidden="true"><svg><use href="#ic-check"/></svg></span>
+                      <span>
+                        <strong data-i18n="lab.sim.l1t">Conversion Website</strong>
+                        <small data-i18n="lab.sim.l1d">Fast landing pages &amp; clean tracking</small>
+                      </span>
+                    </label>
+                    <label class="sim-choice">
+                      <input type="checkbox" value="Ads" data-sim-lever="ads" checked>
+                      <span class="sim-choice-box" aria-hidden="true"><svg><use href="#ic-check"/></svg></span>
+                      <span>
+                        <strong data-i18n="lab.sim.l2t">Multi-Channel Paid Ads</strong>
+                        <small data-i18n="lab.sim.l2d">Google, Meta, TikTok &amp; LinkedIn</small>
+                      </span>
+                    </label>
+                    <label class="sim-choice">
+                      <input type="checkbox" value="Automation & chatbot" data-sim-lever="ai" checked>
+                      <span class="sim-choice-box" aria-hidden="true"><svg><use href="#ic-check"/></svg></span>
+                      <span>
+                        <strong data-i18n="lab.sim.l3t">24/7 AI Lead Assistant</strong>
+                        <small data-i18n="lab.sim.l3d">Instant answers, booking &amp; CRM sync</small>
+                      </span>
+                    </label>
+                    <label class="sim-choice">
+                      <input type="checkbox" value="Video editing" data-sim-lever="video" checked>
+                      <span class="sim-choice-box" aria-hidden="true"><svg><use href="#ic-check"/></svg></span>
+                      <span>
+                        <strong data-i18n="lab.sim.l4t">Short-Form Video &amp; Social</strong>
+                        <small data-i18n="lab.sim.l4d">Edited reels, ad creatives &amp; calendar</small>
+                      </span>
+                    </label>
+                    <label class="sim-choice">
+                      <input type="checkbox" value="Google reviews" data-sim-lever="reviews" checked>
+                      <span class="sim-choice-box" aria-hidden="true"><svg><use href="#ic-check"/></svg></span>
+                      <span>
+                        <strong data-i18n="lab.sim.l5t">Automated Google Reviews</strong>
+                        <small data-i18n="lab.sim.l5d">Post-service invites &amp; local SEO</small>
+                      </span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="lab-sim-output" aria-live="polite">
+                  <div class="lab-out-head">
+                    <span class="lab-code" data-i18n="lab.sim.outHead">SYSTEM COVERAGE DIAGNOSTIC</span>
+                    <span class="lab-status-pill"><span class="live-dot"></span><span data-sim-count>5 / 5 Active</span></span>
+                  </div>
+                  <div class="sim-bars">
+                    <div class="lab-score">
+                      <div class="lab-score-head">
+                        <span data-i18n="lab.sim.b1">Audience Reach &amp; Traffic</span>
+                        <strong data-sim-v="reach">Strong</strong>
+                      </div>
+                      <div class="lab-bar"><i data-sim-bar="reach" style="--pct: 94%"></i></div>
+                    </div>
+                    <div class="lab-score">
+                      <div class="lab-score-head">
+                        <span data-i18n="lab.sim.b2">Visitor-to-Lead Capture</span>
+                        <strong data-sim-v="capture">Instant 24/7</strong>
+                      </div>
+                      <div class="lab-bar"><i data-sim-bar="capture" style="--pct: 96%"></i></div>
+                    </div>
+                    <div class="lab-score">
+                      <div class="lab-score-head">
+                        <span data-i18n="lab.sim.b3">Social Proof &amp; Local Trust</span>
+                        <strong data-sim-v="trust">Compounding</strong>
+                      </div>
+                      <div class="lab-bar"><i data-sim-bar="trust" style="--pct: 92%"></i></div>
+                    </div>
+                    <div class="lab-score">
+                      <div class="lab-score-head">
+                        <span data-i18n="lab.sim.b4">Attribution &amp; System Cohesion</span>
+                        <strong data-sim-v="cohesion">End-to-End</strong>
+                      </div>
+                      <div class="lab-bar"><i data-sim-bar="cohesion" style="--pct: 98%"></i></div>
+                    </div>
+                  </div>
+                  <p class="lab-note" data-sim-summary data-i18n="lab.sim.summaryFull">Full-funnel coverage: ads and reels bring traffic, your website and AI assistant convert visitors 24/7, and automated reviews compound trust.</p>
+                  <a class="btn" href="#contact" data-sim-cta data-services="Website,Ads,Automation & chatbot,Video editing,Social media,Google reviews">
+                    <span data-i18n="lab.sim.cta">Request this custom stack</span>
+                    <svg class="dir-arrow" aria-hidden="true"><use href="#arrow"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
-    <div class="slider" data-reveal="media" tabindex="0" role="region" aria-label="Featured showcase projects" data-i18n-aria="work.sliderAria">
-      <article class="slide">
-        <img src="images/nexora.webp" width="1344" height="756" alt="Nexora dark SaaS landing page displaying an AI workflow orchestrator and pipeline efficiency chart" data-i18n-alt="work.nexora.alt" loading="lazy" decoding="async">
-        <div class="slide-meta">
-          <div class="slide-title">
-            <span class="slide-cat" data-i18n="work.nexora.cat">AI Automation SaaS</span>
-            <h3>Nexora</h3>
-          </div>
-          <p data-i18n="work.nexora.desc">Interactive product flagship letting technical buyers inspect a live automation workflow before reading a single paragraph.</p>
-          <ul role="list"><li data-i18n="tag.website">Website</li><li data-i18n="tag.automation">Automation</li><li data-i18n="tag.linkedinAds">LinkedIn Ads</li></ul>
-        </div>
-      </article>
-      <article class="slide">
-        <img src="images/velora.webp" width="1344" height="756" alt="Velora interior design studio website showcasing a limestone living room with an arched lakeside window" data-i18n-alt="work.velora.alt" loading="lazy" decoding="async">
-        <div class="slide-meta">
-          <div class="slide-title">
-            <span class="slide-cat" data-i18n="work.velora.cat">Architectural Interiors</span>
-            <h3>Velora</h3>
-          </div>
-          <p data-i18n="work.velora.desc">Editorial studio presence pairing full-bleed architectural photography with restrained typography so the spaces speak first.</p>
-          <ul role="list"><li data-i18n="tag.website">Website</li><li data-i18n="tag.social">Social Media</li><li data-i18n="tag.reviews">Google Reviews</li></ul>
-        </div>
-      </article>
-      <article class="slide">
-        <img src="images/eventhive.webp" width="1344" height="756" alt="EventHive website featuring dramatic light shafts across a brutalist concrete hall above live event listings" data-i18n-alt="work.eventhive.alt" loading="lazy" decoding="async">
-        <div class="slide-meta">
-          <div class="slide-title">
-            <span class="slide-cat" data-i18n="work.eventhive.cat">Cultural &amp; Live Events</span>
-            <h3>EventHive</h3>
-          </div>
-          <p data-i18n="work.eventhive.desc">High-contrast ticketing experience surfacing the next three dates directly on the opening screen for frictionless booking.</p>
-          <ul role="list"><li data-i18n="tag.website">Website</li><li data-i18n="tag.video">Video Editing</li><li data-i18n="tag.tiktokAds">TikTok Ads</li></ul>
-        </div>
-      </article>
-      <article class="slide">
-        <img src="images/kestrel.webp" width="1000" height="563" alt="Kestrel treasury software interface displaying net cashflow, runway metrics, and settlement activity" data-i18n-alt="work.kestrel.alt" loading="lazy" decoding="async">
-        <div class="slide-meta">
-          <div class="slide-title">
-            <span class="slide-cat" data-i18n="work.kestrel.cat">Corporate Treasury</span>
-            <h3>Kestrel</h3>
-          </div>
-          <p data-i18n="work.kestrel.desc">Executive finance application uniting cashflow visibility, runway forecasts, and payment approvals on one calm screen.</p>
-          <ul role="list"><li data-i18n="tag.webapp">Web App</li><li data-i18n="tag.automation">Automation</li></ul>
-        </div>
-      </article>
-    </div>
-    <div class="dots" data-reveal role="group" aria-label="Choose a project" data-i18n-aria="work.dotsAria"></div>
-    <p class="note" data-reveal data-i18n="work.note">Concept and showcase builds created to demonstrate our design and engineering standards.</p>
   </section>
 
   <section class="section wrap" id="studio">
@@ -661,7 +994,7 @@ setTimeout(() => document.documentElement.classList.remove('loading'), 5000);
     <nav class="foot-col" data-reveal aria-label="Site sections" data-i18n-aria="footer.navAria">
       <p class="foot-head" data-i18n="footer.navHead">Navigation</p>
       <a href="#services" data-i18n="nav.services">Services</a>
-      <a href="#work" data-i18n="footer.work">Selected Work</a>
+      <a href="#work" data-i18n="footer.work">Solutions</a>
       <a href="#studio" data-i18n="footer.studio">The Studio</a>
       <a href="#process" data-i18n="nav.process">Process</a>
       <a href="#faq" data-i18n="nav.faq">FAQ</a>
