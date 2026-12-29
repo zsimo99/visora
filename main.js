@@ -42,7 +42,7 @@ const TRANSLATIONS = {
     'metrics.replyVal': '< 24h',
     'platforms.aria': 'Managed advertising platforms',
     'platforms.label': 'Managed acquisition channels',
-    'services.tag': '01 / Services',
+    'services.tag': 'Services',
     'services.title': 'Everything you need to compete online',
     'services.intro': 'Engage us for one discipline or consolidate all six. Every system is designed to work together, managed directly by the same senior specialists.',
     'svc.web.title': 'Websites & Web Apps',
@@ -88,7 +88,7 @@ const TRANSLATIONS = {
     'svc.vid.c3': 'Color & Sound',
     'svc.vid.cta': 'Send us footage',
     'svc.vid.badge': '00:14:08 · 4K Grade',
-    'svc.soc.alt': 'Minimalist studio composition of matte smartphones ready for mobile-first brand content',
+    'svc.soc.alt': 'Smartphone on a dark slate surface showing a folder of social media apps',
     'svc.soc.badge': 'Editorial Calendar · Multi-Channel',
     'svc.soc.title': 'Social Media',
     'svc.soc.desc': 'A structured content calendar, restrained art direction tailored to your identity, and active day-to-day community management.',
@@ -96,7 +96,7 @@ const TRANSLATIONS = {
     'svc.soc.c2': 'Visual Direction',
     'svc.soc.c3': 'Community Care',
     'svc.soc.cta': 'Plan your content',
-    'work.tag': '02 / Selected Work',
+    'work.tag': 'Selected Work',
     'work.title': 'Projects designed for clarity and impact',
     'work.prev': 'Previous project',
     'work.next': 'Next project',
@@ -123,7 +123,7 @@ const TRANSLATIONS = {
     'tag.reviews': 'Google Reviews',
     'tag.video': 'Video Editing',
     'tag.tiktokAds': 'TikTok Ads',
-    'studio.tag': '03 / The Studio',
+    'studio.tag': 'The Studio',
     'studio.title': 'One integrated partner, zero fragmentation',
     'studio.lead': 'Growing businesses lose time and consistency juggling separate web freelancers, ad buyers, and video editors. Visora consolidates engineering, brand direction, and acquisition into one disciplined workflow.',
     'studio.p1.title': 'Direct access to senior specialists',
@@ -135,7 +135,7 @@ const TRANSLATIONS = {
     'studio.img1Alt': 'Minimalist concrete and glass studio meeting room with natural light across a long timber table',
     'studio.img2Alt': 'Architectural dark steel and glass studio workspace corridor',
     'studio.caption': 'Strategy, Engineering & Creative Direction',
-    'process.tag': '04 / Process',
+    'process.tag': 'Process',
     'process.title': 'A clear, four-stage delivery model',
     'process.intro': 'Structured milestones, regular working previews, and transparent handoffs from initial audit through long-term growth.',
     'process.s1.title': 'Discover',
@@ -150,7 +150,7 @@ const TRANSLATIONS = {
     'process.s4.title': 'Support',
     'process.s4.desc': 'We stay onboard to maintain performance, ship new pages or automations, and keep channels advancing.',
     'process.s4.out': 'Ongoing Retainer',
-    'faq.tag': '05 / Common Questions',
+    'faq.tag': 'Common Questions',
     'faq.title': 'Practical answers before we begin',
     'faq.introPrefix': 'Have a specific technical or scope question? Write directly to',
     'faq.q1': 'Can we start with a single service instead of a full retainer?',
@@ -163,7 +163,7 @@ const TRANSLATIONS = {
     'faq.a4': 'You drop raw clips or assets into a shared workspace folder. We handle editing, pacing, color grading, captions, scheduling, and comment responses on an agreed monthly calendar.',
     'faq.q5': 'What happens after launch if we need updates or support?',
     'faq.a5': 'We offer structured monthly support retainers covering uptime monitoring, performance maintenance, new landing pages, ad optimization, and ongoing automation adjustments — with under 24-hour response times.',
-    'contact.tag': '06 / Contact',
+    'contact.tag': 'Contact',
     'contact.title': 'Let’s build your digital presence',
     'contact.introPrefix': 'Tell us what you need in a few lines, or write directly to',
     'contact.introSuffix': 'We respond within one business day.',
@@ -232,7 +232,7 @@ const TRANSLATIONS = {
     'metrics.replyVal': '< 24h',
     'platforms.aria': 'Plateformes publicitaires gérées',
     'platforms.label': 'Canaux d’acquisition pilotés',
-    'services.tag': '01 / Services',
+    'services.tag': 'Services',
     'services.title': 'Tout ce qu’il faut pour performer en ligne',
     'services.intro': 'Faites appel à nous pour un besoin ciblé ou réunissez nos six expertises. Chaque levier est pensé pour fonctionner ensemble avec les mêmes spécialistes seniors.',
     'svc.web.title': 'Sites web & applications',
@@ -278,7 +278,7 @@ const TRANSLATIONS = {
     'svc.vid.c3': 'Étalonnage & Son',
     'svc.vid.cta': 'Envoyer vos rushs',
     'svc.vid.badge': '00:14:08 · Étalonnage 4K',
-    'svc.soc.alt': 'Mise en scène minimaliste de smartphones dédiés aux contenus de marque mobile-first',
+    'svc.soc.alt': 'Smartphone sur fond ardoise affichant un dossier d’applications de réseaux sociaux',
     'svc.soc.badge': 'Calendrier éditorial · Multi-canal',
     'svc.soc.title': 'Réseaux sociaux',
     'svc.soc.desc': 'Un calendrier éditorial structuré, une direction artistique fidèle à votre image et une gestion quotidienne de votre communauté.',
@@ -286,7 +286,7 @@ const TRANSLATIONS = {
     'svc.soc.c2': 'Direction visuelle',
     'svc.soc.c3': 'Gestion communauté',
     'svc.soc.cta': 'Planifier vos contenus',
-    'work.tag': '02 / Réalisations',
+    'work.tag': 'Réalisations',
     'work.title': 'Des projets pensés pour la clarté et l’impact',
     'work.prev': 'Projet précédent',
     'work.next': 'Projet suivant',
@@ -313,7 +313,7 @@ const TRANSLATIONS = {
     'tag.reviews': 'Avis Google',
     'tag.video': 'Montage vidéo',
     'tag.tiktokAds': 'TikTok Ads',
-    'studio.tag': '03 / Le Studio',
+    'studio.tag': 'Le Studio',
     'studio.title': 'Un partenaire intégré, zéro dispersion',
     'studio.lead': 'Les entreprises en croissance perdent du temps à coordonner séparément développeurs, acheteurs médias et monteurs. Visora réunit ingénierie, direction de marque et acquisition au sein d’un même processus.',
     'studio.p1.title': 'Accès direct aux spécialistes seniors',
@@ -325,7 +325,7 @@ const TRANSLATIONS = {
     'studio.img1Alt': 'Salle de réunion architecturale en béton et verre baignée de lumière naturelle autour d’une table en bois',
     'studio.img2Alt': 'Couloir de studio moderne aux cloisons en verre et acier noir',
     'studio.caption': 'Stratégie, Ingénierie & Direction Créative',
-    'process.tag': '04 / Méthode',
+    'process.tag': 'Méthode',
     'process.title': 'Une méthode claire en quatre étapes',
     'process.intro': 'Jalons structurés, aperçus fonctionnels réguliers et livrables transparents de l’audit initial à la croissance continue.',
     'process.s1.title': 'Découvrir',
@@ -340,7 +340,7 @@ const TRANSLATIONS = {
     'process.s4.title': 'Accompagner',
     'process.s4.desc': 'Nous restons à vos côtés pour maintenir les performances, livrer de nouvelles pages ou automatisations et faire progresser vos canaux.',
     'process.s4.out': 'Suivi mensuel',
-    'faq.tag': '05 / Questions fréquentes',
+    'faq.tag': 'Questions fréquentes',
     'faq.title': 'Des réponses concrètes avant de démarrer',
     'faq.introPrefix': 'Une question technique ou de périmètre ? Écrivez directement à',
     'faq.q1': 'Pouvons-nous commencer par un seul service plutôt qu’un accompagnement complet ?',
@@ -353,7 +353,7 @@ const TRANSLATIONS = {
     'faq.a4': 'Vous déposez vos rushs bruts dans un espace partagé. Nous prenons en charge le montage, le rythme, l’étalonnage, les sous-titres, la planification et les réponses aux commentaires.',
     'faq.q5': 'Que comprend l’accompagnement après la mise en ligne ?',
     'faq.a5': 'Nos forfaits mensuels couvrent la surveillance, la maintenance technique, l’ajout de pages, l’optimisation des campagnes et les évolutions d’automatisations — avec une réponse sous 24 heures.',
-    'contact.tag': '06 / Contact',
+    'contact.tag': 'Contact',
     'contact.title': 'Construisons votre présence digitale',
     'contact.introPrefix': 'Décrivez votre besoin en quelques lignes, ou écrivez directement à',
     'contact.introSuffix': 'Réponse garantie sous un jour ouvré.',
@@ -422,7 +422,7 @@ const TRANSLATIONS = {
     'metrics.replyVal': 'أقل من 24 س',
     'platforms.aria': 'المنصات الإعلانية المُدارة',
     'platforms.label': 'قنوات الاستحواذ الإعلانية',
-    'services.tag': '01 / خدماتنا',
+    'services.tag': 'خدماتنا',
     'services.title': 'كل ما تحتاجه لتتفوق رقمياً',
     'services.intro': 'اختر خدمة واحدة أو اجمع التخصصات الستة معاً. كل نظام مُصمّم ليعمل بتناغم تام تحت إشراف نفس المختصين.',
     'svc.web.title': 'المواقع والتطبيقات الإلكترونية',
@@ -468,7 +468,7 @@ const TRANSLATIONS = {
     'svc.vid.c3': 'ألوان وصوت احترافي',
     'svc.vid.cta': 'أرسل لقطاتك',
     'svc.vid.badge': '00:14:08 · تلوين 4K',
-    'svc.soc.alt': 'تكوين استوديو أنيق لهواتف ذكية مخصصة لصناعة محتوى العلامات التجارية',
+    'svc.soc.alt': 'هاتف ذكي على سطح داكن يعرض مجلداً لتطبيقات التواصل الاجتماعي',
     'svc.soc.badge': 'خطة محتوى · متعددة القنوات',
     'svc.soc.title': 'إدارة شبكات التواصل',
     'svc.soc.desc': 'خطة نشر منظمة، توجه بصري متزن يعكس هوية علامتك، وإدارة يومية للتعليقات والرسائل.',
@@ -476,7 +476,7 @@ const TRANSLATIONS = {
     'svc.soc.c2': 'توجيه بصري',
     'svc.soc.c3': 'إدارة التفاعل',
     'svc.soc.cta': 'خطّط لمحتواك',
-    'work.tag': '02 / أعمال مختارة',
+    'work.tag': 'أعمال مختارة',
     'work.title': 'مشاريع صُمّمت للوضوح والأثر الملموس',
     'work.prev': 'المشروع السابق',
     'work.next': 'المشروع التالي',
@@ -503,7 +503,7 @@ const TRANSLATIONS = {
     'tag.reviews': 'تقييمات جوجل',
     'tag.video': 'مونتاج فيديو',
     'tag.tiktokAds': 'إعلانات TikTok',
-    'studio.tag': '03 / الاستوديو',
+    'studio.tag': 'الاستوديو',
     'studio.title': 'شريك واحد متكامل، بلا تشتّت',
     'studio.lead': 'تفقد الشركات النامية الكثير من الوقت والاتساق عند التعامل مع مطورين ومسوقين ومصممين منفصلين. تجمع Visora الهندسة وتوجيه العلامة والاستحواذ في سير عمل واحد منضبط.',
     'studio.p1.title': 'تواصل مباشر مع خبراء المشروع',
@@ -515,7 +515,7 @@ const TRANSLATIONS = {
     'studio.img1Alt': 'قاعة اجتماعات معمارية من الخرسانة والزجاج بإضاءة طبيعية حول طاولة خشبية',
     'studio.img2Alt': 'ممر استوديو عصري بجدران زجاجية وإطارات فولاذية سوداء',
     'studio.caption': 'الاستراتيجية، الهندسة والتوجيه الإبداعي',
-    'process.tag': '04 / منهجيتنا',
+    'process.tag': 'منهجيتنا',
     'process.title': 'منهجية تنفيذ واضحة من أربع مراحل',
     'process.intro': 'محطات منظمة، معاينات حية مستمرة، وتسليم شفاف من مرحلة التدقيق الأولى حتى النمو طويل الأمد.',
     'process.s1.title': 'الاستكشاف',
@@ -530,7 +530,7 @@ const TRANSLATIONS = {
     'process.s4.title': 'الدعم المستمر',
     'process.s4.desc': 'نبقى إلى جانبك للحفاظ على الأداء وإضافة صفحات أو أتمتة جديدة ومواصلة تطوير قنواتك.',
     'process.s4.out': 'دعم ومتابعة شهرية',
-    'faq.tag': '05 / الأسئلة الشائعة',
+    'faq.tag': 'الأسئلة الشائعة',
     'faq.title': 'إجابات واضحة قبل أن نبدأ',
     'faq.introPrefix': 'هل لديك سؤال تقني أو استفسار خاص بنطاق المشروع؟ راسلنا مباشرة على',
     'faq.q1': 'هل يمكننا البدء بخدمة واحدة بدلاً من باقة كاملة؟',
@@ -543,7 +543,7 @@ const TRANSLATIONS = {
     'faq.a4': 'ترفع اللقطات الخام في مجلد عمل مشترك، ونتولى نحن المونتاج وتصحيح الألوان والترجمة والجدولة والرد على التعليقات وفق خطة شهرية متفق عليها.',
     'faq.q5': 'ما الذي يشمله الدعم والصيانة بعد الإطلاق؟',
     'faq.a5': 'نقدم باقات دعم شهرية منظمة تشمل مراقبة الأداء والتحديثات التقنية وإضافة صفحات جديدة وتحسين الحملات وتطوير الأتمتة بوقت استجابة أقل من 24 ساعة.',
-    'contact.tag': '06 / تواصل معنا',
+    'contact.tag': 'تواصل معنا',
     'contact.title': 'لنبنِ حضورك الرقمي معاً',
     'contact.introPrefix': 'أخبرنا بما تحتاجه في سطور قليلة، أو راسلنا مباشرة على',
     'contact.introSuffix': 'نرد خلال يوم عمل واحد.',
@@ -612,6 +612,65 @@ const spy = new IntersectionObserver((entries) => {
 }, { rootMargin: '-40% 0px -55%' });
 $$('main section[id]').forEach((s) => spy.observe(s));
 
+const calm = matchMedia('(prefers-reduced-motion: reduce)');
+
+// Open the hero laptop once the loader has lifted and it is on screen
+const laptop = $('.laptop');
+const openLaptop = new IntersectionObserver(([{ isIntersecting }]) => {
+  if (!isIntersecting) return;
+  laptop.classList.add('open');
+  openLaptop.disconnect();
+}, { threshold: 0.35 });
+// Loader: lifts when the page has loaded (3s at most), after its logo has had time to assemble
+const wait = (ms) => new Promise((done) => setTimeout(done, ms));
+const ready = Promise.all([
+  Promise.race([new Promise((done) => addEventListener('load', done, { once: true })), wait(3000)]),
+  wait(calm.matches ? 0 : 1100),
+]).then(() => {
+  document.documentElement.classList.remove('loading');
+});
+ready.then(() => openLaptop.observe(laptop));
+
+// Count the first number in an element up from zero; returns the function that starts it
+const counter = (el) => {
+  const end = el.textContent;
+  const [num] = end.match(/\d+(\.\d+)?/);
+  const decimals = num.split('.')[1]?.length ?? 0;
+  const pad = num.startsWith('0') ? '0' : '\u2007'; // figure space keeps the width steady
+  const delay = el.closest('.metrics, .demo') ? 750 : 200;
+  let shown;
+  const draw = (progress) => {
+    shown = progress < 1 ? end.replace(num, (num * progress).toFixed(decimals).padStart(num.length, pad)) : end;
+    el.textContent = shown;
+  };
+  draw(0);
+  return () => {
+    const start = performance.now() + delay;
+    const tick = (now) => {
+      if (el.textContent !== shown) return; // a language switch rewrote it
+      const p = Math.min(Math.max((now - start) / 1600, 0), 1);
+      draw(1 - (1 - p) ** 3);
+      if (p < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  };
+};
+
+// Play service demos and counters when at least half of them is on screen
+const playOnView = () => {
+  const counters = new Map(calm.matches ? [] : $$('.metrics dd, .ads-row span, .ask-score, .card-index, .pillar-num, .step-num')
+    .map((el) => [el, counter(el)]));
+  const play = new IntersectionObserver((entries) => {
+    entries.filter((e) => e.isIntersecting).forEach(({ target }) => {
+      target.classList.add('play');
+      [target, ...target.querySelectorAll('span')].forEach((el) => counters.get(el)?.());
+      play.unobserve(target);
+    });
+  }, { threshold: 0.5 });
+  const targets = [...$$('.demo'), ...[...counters.keys()].filter((el) => !el.closest('.demo'))];
+  ready.then(() => targets.forEach((el) => play.observe(el)));
+};
+
 // Reveal on scroll across all sections
 const revealTargets = $$('[data-reveal]');
 const reveal = new IntersectionObserver((entries) => {
@@ -621,7 +680,7 @@ const reveal = new IntersectionObserver((entries) => {
     reveal.unobserve(target);
   });
 }, { rootMargin: '0px 0px -32px 0px', threshold: 0.04 });
-revealTargets.forEach((el) => reveal.observe(el));
+ready.then(() => revealTargets.forEach((el) => reveal.observe(el)));
 
 // Guarantee elements at the very bottom of the page reveal when reaching the footer
 const revealAtBottom = () => {
@@ -651,7 +710,6 @@ const goTo = (i, behavior) => {
   const s = slides[Math.max(0, Math.min(i, slides.length - 1))];
   slider.scrollTo({ left: s.offsetLeft - (slider.clientWidth - s.offsetWidth) / 2, behavior });
 };
-const calm = matchMedia('(prefers-reduced-motion: reduce)');
 const glide = (i) => goTo(i, calm.matches ? 'instant' : 'smooth');
 
 const dotsWrap = $('.dots');
@@ -686,6 +744,17 @@ $$('.arrows button').forEach((b) => {
 const descMeta = $('meta[name="description"]');
 const langButtons = $$('.lang-switch button[data-lang]');
 
+// Wrap each word so CSS can animate them one after another
+const splitWords = (el) => {
+  el.replaceChildren(...el.textContent.split(' ').flatMap((text, i) => {
+    const word = document.createElement('span');
+    word.className = 'word';
+    word.style.setProperty('--i', i);
+    word.textContent = text;
+    return i ? [' ', word] : [word];
+  }));
+};
+
 const applyLanguage = (lang, persist = true) => {
   if (!TRANSLATIONS[lang]) lang = 'en';
   activeLang = lang;
@@ -699,6 +768,7 @@ const applyLanguage = (lang, persist = true) => {
   $$('[data-i18n]').forEach((el) => {
     el.textContent = t(el.dataset.i18n);
   });
+  $$('h2[data-i18n], .lead').forEach(splitWords);
   $$('[data-i18n-placeholder]').forEach((el) => {
     el.setAttribute('placeholder', t(el.dataset.i18nPlaceholder));
   });
@@ -737,6 +807,7 @@ const detectInitialLang = () => {
   return 'en';
 };
 applyLanguage(detectInitialLang(), false);
+playOnView();
 
 // Contact pre-selection and mailto submission
 $$('[data-service]').forEach((link) => link.addEventListener('click', () => {

@@ -17,7 +17,11 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap">
 <link rel="preload" as="image" href="images/hero-mountain.webp" fetchpriority="high">
 <link rel="stylesheet" href="styles.css">
-<script>document.documentElement.classList.add('js')</script>
+<script>
+document.documentElement.classList.add('js', 'loading');
+// Safety net: never leave visitors on the loader if main.js fails
+setTimeout(() => document.documentElement.classList.remove('loading'), 5000);
+</script>
 <script src="main.js" defer></script>
 </head>
 <body>
@@ -75,6 +79,15 @@
   </symbol>
 </svg>
 
+<div class="loader" aria-hidden="true">
+  <svg viewBox="0 0 32 32">
+    <path d="M4.5 6.5H9.8L16 19.8L13.4 25.5L4.5 6.5Z" fill="url(#v-back)"/>
+    <path d="M22.2 6.5H27.5L18.6 25.5H13.4L22.2 6.5Z" fill="url(#v-front)"/>
+    <path d="M16 6.5L18.1 10L16 13.5L13.9 10L16 6.5Z" fill="#93C5FD"/>
+  </svg>
+  <span></span>
+</div>
+
 <a class="skip" href="#hero-heading" data-i18n="skip">Skip to content</a>
 
 <header class="nav" id="top">
@@ -108,7 +121,7 @@
     <div class="wrap hero-inner">
       <div class="hero-grid">
         <div class="hero-copy">
-          <p class="pill"><span class="live-dot" aria-hidden="true"></span><span data-i18n="hero.pill">IT Solutions &amp; Digital Presence Agency</span></p>
+          <p class="kicker" data-i18n="hero.pill">IT Solutions &amp; Digital Presence Agency</p>
           <h1 id="hero-heading" tabindex="-1">
             <span class="line"><span data-i18n="hero.line1">We Build &amp; Grow</span></span>
             <span class="line"><span data-i18n="hero.line2">Your Presence Online</span></span>
@@ -139,12 +152,13 @@
                 <feGaussianBlur stdDeviation="24"/>
               </filter>
             </defs>
-            <path d="M90 470 C 125 220, 345 45, 690 18" stroke="url(#arc-aura)" stroke-width="58" stroke-linecap="round" filter="url(#arc-blur)"/>
-            <path d="M108 455 C 145 215, 360 48, 690 22" stroke="url(#arc-rim)" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M90 470 C 125 220, 345 45, 690 18" pathLength="1" stroke="url(#arc-aura)" stroke-width="58" stroke-linecap="round" filter="url(#arc-blur)"/>
+            <path d="M108 455 C 145 215, 360 48, 690 22" pathLength="1" stroke="url(#arc-rim)" stroke-width="2.4" stroke-linecap="round"/>
           </svg>
 
           <div class="laptop">
             <div class="laptop-lid">
+              <i></i><i></i><i></i><i class="laptop-back"><svg viewBox="0 0 32 32"><use href="#logo-mark"/></svg></i>
               <div class="laptop-bezel">
                 <span class="laptop-cam"></span>
                 <div class="laptop-screen">
@@ -186,8 +200,20 @@
                 </div>
               </div>
             </div>
-            <div class="laptop-base"></div>
-            <div class="laptop-shadow"></div>
+            <div class="laptop-base">
+              <div class="laptop-shadow"></div>
+              <i></i><i></i><i></i><i></i><i></i><i></i>
+              <div class="laptop-deck">
+                <svg class="laptop-keys" viewBox="0 0 140 60" preserveAspectRatio="none">
+                  <defs><pattern id="key" width="10" height="10" patternUnits="userSpaceOnUse"><rect x=".6" y=".6" width="8.8" height="8.8" rx="1.3" fill="#1b2130"/></pattern></defs>
+                  <rect width="140" height="50" fill="url(#key)"/>
+                  <rect y="50" width="40" height="10" fill="url(#key)"/>
+                  <rect x="40.6" y="50.6" width="58.8" height="8.8" rx="1.3" fill="#1b2130"/>
+                  <rect x="100" y="50" width="40" height="10" fill="url(#key)"/>
+                </svg>
+                <span class="laptop-pad"></span>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -228,7 +254,7 @@
   <section class="section wrap" id="services">
     <div class="head">
       <div>
-        <p class="tag" data-reveal data-i18n="services.tag">01 / Services</p>
+        <p class="tag" data-reveal><b>01</b><span data-i18n="services.tag">Services</span></p>
         <h2 data-reveal data-i18n="services.title">Everything you need to compete online</h2>
       </div>
       <p data-reveal data-i18n="services.intro">Engage us for one discipline or consolidate all six. Every system is designed to work together, managed directly by the same senior specialists.</p>
@@ -283,10 +309,10 @@
             <span data-i18n="svc.ads.h1">Channel Allocation</span>
             <span data-i18n="svc.ads.h2">Live Optimization</span>
           </div>
-          <div class="ads-row" style="--from:.45;--to:.92"><svg><use href="#google"/></svg><i></i><span>44%</span></div>
-          <div class="ads-row" style="--from:.60;--to:.74"><svg><use href="#meta"/></svg><i></i><span>31%</span></div>
-          <div class="ads-row" style="--from:.55;--to:.42"><svg><use href="#tiktok"/></svg><i></i><span>15%</span></div>
-          <div class="ads-row" style="--from:.50;--to:.28"><svg><use href="#linkedin"/></svg><i></i><span>10%</span></div>
+          <div class="ads-row" style="--to:.92"><svg><use href="#google"/></svg><i></i><span>44%</span></div>
+          <div class="ads-row" style="--to:.74"><svg><use href="#meta"/></svg><i></i><span>31%</span></div>
+          <div class="ads-row" style="--to:.42"><svg><use href="#tiktok"/></svg><i></i><span>15%</span></div>
+          <div class="ads-row" style="--to:.28"><svg><use href="#linkedin"/></svg><i></i><span>10%</span></div>
         </div>
         <div class="card-text">
           <span class="card-index" aria-hidden="true">03</span>
@@ -355,7 +381,7 @@
 
       <article class="card" data-reveal>
         <div class="demo demo-media demo-media-top">
-          <img src="images/service-mobile.webp" width="1080" height="720" alt="Minimalist studio composition of matte smartphones ready for mobile-first brand content" data-i18n-alt="svc.soc.alt" loading="lazy" decoding="async">
+          <img src="images/service-social.webp" width="1080" height="720" alt="Smartphone on a dark slate surface showing a folder of social media apps" data-i18n-alt="svc.soc.alt" loading="lazy" decoding="async">
           <span class="media-badge" aria-hidden="true" data-i18n="svc.soc.badge">Editorial Calendar · Multi-Channel</span>
         </div>
         <div class="card-text">
@@ -376,7 +402,7 @@
   <section class="section work" id="work">
     <div class="wrap head">
       <div>
-        <p class="tag" data-reveal data-i18n="work.tag">02 / Selected Work</p>
+        <p class="tag" data-reveal><b>02</b><span data-i18n="work.tag">Selected Work</span></p>
         <h2 data-reveal data-i18n="work.title">Projects designed for clarity and impact</h2>
       </div>
       <div class="arrows" data-reveal>
@@ -437,7 +463,7 @@
   <section class="section wrap" id="studio">
     <div class="studio-grid">
       <div class="studio-copy">
-        <p class="tag" data-reveal data-i18n="studio.tag">03 / The Studio</p>
+        <p class="tag" data-reveal><b>03</b><span data-i18n="studio.tag">The Studio</span></p>
         <h2 data-reveal data-i18n="studio.title">One integrated partner, zero fragmentation</h2>
         <p class="studio-lead" data-reveal data-i18n="studio.lead">Growing businesses lose time and consistency juggling separate web freelancers, ad buyers, and video editors. Visora consolidates engineering, brand direction, and acquisition into one disciplined workflow.</p>
         <ol class="pillars" role="list">
@@ -480,7 +506,7 @@
   <section class="section wrap" id="process">
     <div class="head">
       <div>
-        <p class="tag" data-reveal data-i18n="process.tag">04 / Process</p>
+        <p class="tag" data-reveal><b>04</b><span data-i18n="process.tag">Process</span></p>
         <h2 data-reveal data-i18n="process.title">A clear, four-stage delivery model</h2>
       </div>
       <p data-reveal data-i18n="process.intro">Structured milestones, regular working previews, and transparent handoffs from initial audit through long-term growth.</p>
@@ -528,36 +554,36 @@
   <section class="section wrap faq-section" id="faq" aria-labelledby="faq-heading">
     <div class="faq-grid">
       <div class="faq-intro">
-        <p class="tag" data-reveal data-i18n="faq.tag">05 / Common Questions</p>
+        <p class="tag" data-reveal><b>05</b><span data-i18n="faq.tag">Common Questions</span></p>
         <h2 id="faq-heading" data-reveal data-i18n="faq.title">Practical answers before we begin</h2>
         <p data-reveal><span data-i18n="faq.introPrefix">Have a specific technical or scope question? Write directly to</span> <a href="mailto:hello@visora.agency">hello@visora.agency</a>.</p>
       </div>
       <div class="accordion">
-        <details open data-reveal>
+        <details name="faq" open data-reveal>
           <summary data-i18n="faq.q1">Can we start with a single service instead of a full retainer?</summary>
           <div class="faq-body">
             <p data-i18n="faq.a1">Yes. Many clients begin with a focused website rebuild, an automation workflow, or a single ad channel before expanding into additional services once the foundation is performing.</p>
           </div>
         </details>
-        <details data-reveal>
+        <details name="faq" data-reveal>
           <summary data-i18n="faq.q2">How long does a typical website or automation project take?</summary>
           <div class="faq-body">
             <p data-i18n="faq.a2">Focused marketing sites and chatbots usually launch within 2 to 4 weeks. Larger custom web applications or multi-channel launch systems typically span 5 to 8 weeks with weekly working previews.</p>
           </div>
         </details>
-        <details data-reveal>
+        <details name="faq" data-reveal>
           <summary data-i18n="faq.q3">Do we own our website, source code, and advertising accounts?</summary>
           <div class="faq-body">
             <p data-i18n="faq.a3">Completely. Your domain, hosting, repository, analytics, and ad accounts are set up under your company credentials so you retain full ownership and historical data at all times.</p>
           </div>
         </details>
-        <details data-reveal>
+        <details name="faq" data-reveal>
           <summary data-i18n="faq.q4">How do video editing and social media workflows operate?</summary>
           <div class="faq-body">
             <p data-i18n="faq.a4">You drop raw clips or assets into a shared workspace folder. We handle editing, pacing, color grading, captions, scheduling, and comment responses on an agreed monthly calendar.</p>
           </div>
         </details>
-        <details data-reveal>
+        <details name="faq" data-reveal>
           <summary data-i18n="faq.q5">What happens after launch if we need updates or support?</summary>
           <div class="faq-body">
             <p data-i18n="faq.a5">We offer structured monthly support retainers covering uptime monitoring, performance maintenance, new landing pages, ad optimization, and ongoing automation adjustments — with under 24-hour response times.</p>
@@ -570,7 +596,7 @@
   <section class="section wrap" id="contact">
     <div class="contact">
       <div class="contact-text">
-        <p class="tag" data-reveal data-i18n="contact.tag">06 / Contact</p>
+        <p class="tag" data-reveal><b>06</b><span data-i18n="contact.tag">Contact</span></p>
         <h2 data-reveal data-i18n="contact.title">Let’s build your digital presence</h2>
         <p data-reveal><span data-i18n="contact.introPrefix">Tell us what you need in a few lines, or write directly to</span> <a href="mailto:hello@visora.agency">hello@visora.agency</a>. <span data-i18n="contact.introSuffix">We respond within one business day.</span></p>
         <figure class="contact-visual" data-reveal="media">
